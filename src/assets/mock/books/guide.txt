@@ -1,5 +1,5 @@
 ================================================================================
-FOLDER: src/assets/books/
+FOLDER: src/assets/mock/books/
 PURPOSE: Per-Book Chapter Lists (Keeps mock/books.json Fast & Lightweight)
 ================================================================================
 
@@ -10,8 +10,8 @@ PURPOSE: Per-Book Chapter Lists (Keeps mock/books.json Fast & Lightweight)
   * Purpose: Holds the chapter index array for one book so the Dashboard
     only downloads the small mock/books.json summary on startup.
 
-2. SAMPLE JSON (src/assets/books/my_book.json)
-----------------------------------------------
+2. SAMPLE JSON (src/assets/mock/books/my_book.json)
+---------------------------------------------------
 {
   "bookId": "my_book",
   "chapters": [
@@ -40,8 +40,8 @@ PURPOSE: Per-Book Chapter Lists (Keeps mock/books.json Fast & Lightweight)
 
 3. STEP-BY-STEP FOR NEW TENANT
 ------------------------------
-Step 1: Create one file per book named src/assets/books/<book_id>.json.
+Step 1: Create one file per book named src/assets/mock/books/<book_id>.json.
 Step 2: Add each chapter's metadata and point "contentUrl" to
         "mock/chapters/<book_id>/<chapter_id>.json".
 Step 3: In src/assets/mock/books.json, set "chapterCount" and
-        "chaptersUrl": "books/<book_id>.json" (with "chapters": []).
+        "chaptersUrl": "mock/books/<book_id>.json" (with "chapters": []).
