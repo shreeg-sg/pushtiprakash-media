@@ -58,7 +58,7 @@ PURPOSE: Master Runtime Configuration Files for Your White-Label App
     "title": { "en": "My First Book", "hi": "मेरी पहली पुस्तक" },
     "subtitle": { "en": "Subtitle" },
     "chapterCount": 10,
-    "chaptersUrl": "books/my_book.json",
+    "chaptersUrl": "mock/books/my_book.json",
     "chapters": []
   }
 ]
@@ -86,3 +86,28 @@ Step 2: Configure supportedLanguages.json (at least one language isEnabled: true
 Step 3: Configure auth_config.json (set enabled: false to disable login).
 Step 4: Add books to books.json and chapter lists under src/assets/books/.
 Step 5: Validate all JSON files before pushing to GitHub / CDN.
+
+
+================================================================================
+FEATURE FLAGS & TENANT OPTIONS (v2026.12.2)
+================================================================================
+1. app_identity.json -> "features":
+   {
+     "features": {
+       "enableTts": true,       // Set false for Colleges that don't need TTS
+       "enableAudio": true,     // Set false to hide audio player completely
+       "enableCalendar": true   // Set false to hide Calendar tab in sidebar
+     }
+   }
+
+2. auth_config.json -> Temple vs. College Mode:
+   - Temple / Open Mode ("requireUniqueId": false):
+     Captures Name, Email, Mobile, State. Unique ID field is hidden.
+   - College / Institutional Mode ("requireUniqueId": true):
+     Captures ONLY Unique ID + Email (Name, Mobile, State are hidden and stored
+     as NULL). Both Unique ID and Email must match the same active record in
+     Supabase `allowed_unique_ids` (recommended) or `mock/<tenant>/uniqueId.json`.
+
+3. updateBannerMessage.json:
+   - Supports "order" (ascending sort) and "url" (internal "/tippani" or
+     external "https://...") in addition to "targetBookId" / "targetChapterId".
