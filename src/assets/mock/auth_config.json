@@ -6,16 +6,24 @@
   "inactivityExpiryDays": 30,
   "requireUniqueId": false,
   "uniqueIdSource": "supabase",
-  "uniqueIdJsonPath": "assets/pushtiprakash/uniqueId.json",
+  "uniqueIdJsonPath": "mock/pushtiprakash/uniqueId.json",
   "uniqueIdLabel": {
-    "en": "Roll Number / Unique ID",
-    "hi": "रोल नंबर / यूनिक आईडी",
-    "gu": "રોલ નંબર / યુનિક આઈડી"
+    "en": "Unique ID",
+    "hi": "यूनिक आईडी",
+    "gu": "યુનિક આઈડી"
   },
   "fields": {
-    "name": { "required": true },
-    "email": { "required": true },
-    "mobile": { "required": true },
-    "state": { "required": true }
+    "name": {
+      "required": true
+    },
+    "email": {
+      "required": true
+    },
+    "mobile": {
+      "required": true
+    },
+    "state": {
+      "required": true
+    }
   }
 }
