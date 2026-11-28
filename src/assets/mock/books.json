@@ -15,7 +15,7 @@
       "en": "16 Foundational Treatises by Shri Vallabhacharya"
     },
     "chapterCount": 18,
-    "chaptersUrl": "books/book_shodash_granth.json",
+    "chaptersUrl": "mock/books/book_shodash_granth.json",
     "chapters": []
   },
   {
@@ -34,7 +34,7 @@
       "en": "Sacred Chronicles of the 84 Disciples of Shri Vallabhacharya"
     },
     "chapterCount": 84,
-    "chaptersUrl": "books/book_84_varta.json",
+    "chaptersUrl": "mock/books/book_84_varta.json",
     "chapters": []
   },
   {
@@ -53,7 +53,7 @@
       "en": "Sacred Chronicles of the 252 Disciples of Shri Gusainji"
     },
     "chapterCount": 252,
-    "chaptersUrl": "books/book_252_varta.json",
+    "chaptersUrl": "mock/books/book_252_varta.json",
     "chapters": []
   },
   {
@@ -72,7 +72,7 @@
       "en": "41 Epistles of Divine Guidance by Shri Hariray Mahaprabhu"
     },
     "chapterCount": 41,
-    "chaptersUrl": "books/book_shiksha_patra.json",
+    "chaptersUrl": "mock/books/book_shiksha_patra.json",
     "chapters": []
   }
 ]
