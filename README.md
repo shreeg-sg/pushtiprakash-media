@@ -60,7 +60,7 @@ your-media-repository/
 | **Config JSONs** | `src/assets/mock/*.json` | **JSON** (UTF-8) | Valid JSON, no trailing commas | `1 KB - 20 KB` | **50 KB** | Branding, auth, languages, UI labels, banners, ads, schedules |
 | **Calendar Month JSONs** | `src/assets/mock/calendar/<year>/<month>.json` | **JSON** (UTF-8) | Valid JSON with `days` + `hinduDay` + `events` | `2 KB - 15 KB` | **50 KB** | Tippani Gregorian/Hindu Tithi calendar & daily event list |
 | **Chapter JSONs** | `src/assets/mock/chapters/<book_id>/<ch_id>.json` | **JSON** (UTF-8) | Valid JSON with `transcript` map | `1 KB - 15 KB` | **100 KB** | On-demand chapter text & optional images |
-| **Unique ID Allowlist** | `src/assets/<tenantName>/uniqueId.json` | **JSON** (UTF-8) | Array or `{ "ids": [...] }` of valid IDs | `1 KB - 100 KB` | **500 KB** | Used only when `auth_config.json` sets `uniqueIdSource: "json"` |
+| **Unique ID Allowlist** | `src/mock/<tenantName>/uniqueId.json` | **JSON** (UTF-8) | Array or `{ "ids": [...] }` of valid IDs | `1 KB - 100 KB` | **500 KB** | Used only when `auth_config.json` sets `uniqueIdSource: "json"` |
 
 ---
 
@@ -113,4 +113,25 @@ CDNs (jsDelivr, Cloudflare) and mobile WebViews cache media aggressively. Whenev
 - [ ] **Square Logo:** `src/assets/images/logo.png` is `1024 x 1024 px` transparent PNG under `500 KB`.
 - [ ] **Lowercase Filenames:** All files in `images/`, `audio/`, `calendar/`, and `chapters/` are lowercase without spaces.
 - [ ] **JSON Validated:** All files in `src/assets/mock/` pass strict JSON validation.
-- [ ] **Auth Configured (if enabled):** `mock/auth_config.json` has the tenant's `supabaseUrl`, `supabaseAnonKey`, and `tenantId` (and `src/assets/<tenantName>/uniqueId.json` if using JSON Unique ID mode).
+- [ ] **Auth Configured (if enabled):** `mock/auth_config.json` has the tenant's `supabaseUrl`, `supabaseAnonKey`, and `tenantId` (and `src/mock/<tenantName>/uniqueId.json` if using JSON Unique ID mode).
+
+
+## 7. Temple & College Configuration Reference (v2026.12.2)
+
+* **Feature Flags (`src/assets/mock/app_identity.json`):**
+  ```json
+  "features": {
+    "enableTts": true,
+    "enableAudio": true,
+    "enableCalendar": true
+  }
+  ```
+  Set `"enableTts": false` for educational organizations that do not require Text-to-Speech (hides the TTS dock when no MP3 is attached and hides TTS badges on chapter rows).
+* **Paired Unique ID + Email Login (`src/assets/mock/auth_config.json`):**
+  * `"requireUniqueId": false` (Temple/open mode): Captures Name, Email, Mobile, and State; Unique ID field is hidden.
+  * `"requireUniqueId": true` (College/org mode): Captures **only** Unique ID + Email (other fields hidden and stored as `NULL`), and requires **both** to match the same active record in Supabase `allowed_unique_ids` (recommended) or `src/assets/mock/<tenant>/uniqueId.json`.
+* **Flexible Calendar (`src/assets/mock/calendar/<year>/<month>.json`):**
+  * Omit `hinduMonth`, `hinduDay`, `hinduTithiShort`, and `paksha` for a clean Gregorian Academic Calendar.
+  * Supports optional `shortLabel` in date cells, event `category` badges (`exam`, `holiday`, `academic`, `utsav`, `event`), and multi-day `endDate` ranges.
+* **Announcement Banners (`src/assets/mock/updateBannerMessage.json`):**
+  * Supports `order` (ascending sort) and clickable `url` (internal routes like `"/tippani"` or external `https://` links) alongside `targetBookId` / `targetChapterId`.
