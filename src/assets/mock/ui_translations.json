@@ -188,5 +188,55 @@
     "en": "Cancel",
     "hi": "रद्द करें",
     "gu": "રદ કરો"
+  },
+  "login_err_name": {
+    "en": "Please enter your full name.",
+    "hi": "कृपया अपना पूरा नाम दर्ज करें।",
+    "gu": "કૃપા કરીને તમારું પૂરું નામ દાખલ કરો."
+  },
+  "login_err_email": {
+    "en": "Please enter a valid email address.",
+    "hi": "कृपया एक मान्य ईमेल पता दर्ज करें।",
+    "gu": "કૃપા કરીને માન્ય ઈમેલ સરનામું દાખલ કરો."
+  },
+  "login_err_mobile": {
+    "en": "Please enter a valid 10 to 15 digit mobile number.",
+    "hi": "कृपया 10 से 15 अंकों का मान्य मोबाइल नंबर दर्ज करें।",
+    "gu": "કૃપા કરીને 10 થી 15 અંકનો માન્ય મોબાઇલ નંબર દાખલ કરો."
+  },
+  "login_err_state": {
+    "en": "Please enter your state.",
+    "hi": "कृपया अपना राज्य दर्ज करें।",
+    "gu": "કૃપા કરીને તમારું રાજ્ય દાખલ કરો."
+  },
+  "login_err_unique_id_required": {
+    "en": "Please enter your Unique ID.",
+    "hi": "कृपया अपना यूनिक आईडी दर्ज करें।",
+    "gu": "કૃપા કરીને તમારું યુનિક આઈડી દાખલ કરો."
+  },
+  "login_err_invalid_unique_id": {
+    "en": "Invalid Unique ID or Email. Please verify with your organization.",
+    "hi": "अमान्य यूनिक आईडी या ईमेल। कृपया अपनी संस्था से संपर्क करें।",
+    "gu": "અમાન્ય યુનિક આઈડી અથવા ઈમેલ. કૃપા કરીને તમારી સંસ્થા સાથે ચકાસો."
+  },
+  "login_err_network": {
+    "en": "Unable to reach server. Please check your internet connection and try again.",
+    "hi": "सर्वर से संपर्क नहीं हो पा रहा है। कृपया इंटरनेट जांचें और पुनः प्रयास करें।",
+    "gu": "સર્વર સાથે સંપર્ક થઈ શક્યો નથી. કૃપા કરીને ઇન્ટરનેટ તપાસો અને ફરી પ્રયાસ કરો."
+  },
+  "nav_logout": {
+    "en": "Switch Account / Logout",
+    "hi": "लॉगआउट / खाता बदलें",
+    "gu": "લોગઆઉટ / ખાતું બદલો"
+  },
+  "logout_confirm_title": {
+    "en": "Logout",
+    "hi": "लॉगआउट",
+    "gu": "લોગઆઉટ"
+  },
+  "logout_confirm_message": {
+    "en": "Are you sure you want to logout from this device?",
+    "hi": "क्या आप वाकई इस डिवाइस से लॉगआउट करना चाहते हैं?",
+    "gu": "શું તમે ખરેખર આ ઉપકરણમાંથી લોગઆઉટ કરવા માંગો છો?"
   }
 }
