@@ -165,9 +165,9 @@
     "gu": "રોલ નંબર / યુનિક આઈડી"
   },
   "login_submit_button": {
-    "en": "Login & Continue",
-    "hi": "लॉग इन करें और आगे बढ़ें",
-    "gu": "લોગ ઇન કરો અને આગળ વધો"
+    "en": "Continue",
+    "hi": "आगे बढ़ें",
+    "gu": "આગળ વધો"
   },
   "login_other_device_title": {
     "en": "Active Session Found",
