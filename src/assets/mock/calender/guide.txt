@@ -58,3 +58,50 @@ Step 1: Create a year folder (e.g., 2026/) under src/assets/mock/calendar/.
 Step 2: Add lowercase <month>.json files (e.g., november.json, december.json).
 Step 3: Populate "days" (1..31) with "hinduDay", "hinduTithiShort", and optional
         "events" (with optional targetBookId/targetChapterId deep links).
+
+
+======================================================================
+ACADEMIC / COLLEGE CALENDAR SAMPLE (No Hindu Tithi Required)
+======================================================================
+If your organization is a College/School and does not use Hindu Tithi,
+simply omit "hinduMonth", "hinduDay", "hinduTithiShort", and "paksha".
+The calendar will display clean Gregorian dates, optional "shortLabel"
+inside the cell, optional "category" badges (exam, holiday, academic,
+event), and optional multi-day "endDate" ranges:
+
+{
+  "year": 2026,
+  "month": 12,
+  "monthName": "december",
+  "days": [
+    {
+      "id": "2026-12-10",
+      "day": 10,
+      "shortLabel": { "en": "Exams", "hi": "परीक्षा", "gu": "પરીક્ષા" },
+      "isHighlighted": true,
+      "events": [
+        {
+          "id": "evt_sem_exam",
+          "category": "exam",
+          "title": { "en": "Semester Final Exams", "hi": "सेमेस्टर अंतिम परीक्षा" },
+          "description": { "en": "Hall tickets mandatory. Reporting at 9:30 AM." },
+          "time": "10:00 AM",
+          "endDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25",
+      "day": 25,
+      "shortLabel": "Holiday",
+      "isHighlighted": true,
+      "events": [
+        {
+          "id": "evt_holiday",
+          "category": "holiday",
+          "title": { "en": "Christmas Holiday" }
+        }
+      ]
+    }
+  ]
+}
