@@ -20,10 +20,10 @@
       "required": true
     },
     "mobile": {
-      "required": true
+      "required": false
     },
     "state": {
-      "required": true
+      "required": false
     }
   }
 }
