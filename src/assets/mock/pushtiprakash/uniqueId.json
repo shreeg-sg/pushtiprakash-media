@@ -1,11 +1,16 @@
 {
   "tenant": "pushtiprakash",
-  "description": "Sample allowlist when auth_config.json sets uniqueIdSource = 'json'",
+  "description": "Allowlist when auth_config.json sets requireUniqueId = true and uniqueIdSource = 'json'. Both id and email must match for login.",
   "ids": [
-    "101",
-    "102",
-    "103",
-    "STU-2026-001",
-    "STU-2026-002"
+    {
+      "id": "STU-2026-001",
+      "email": "student1@example.com",
+      "active": true
+    },
+    {
+      "id": "STU-2026-002",
+      "email": "student2@example.com",
+      "active": true
+    }
   ]
 }
