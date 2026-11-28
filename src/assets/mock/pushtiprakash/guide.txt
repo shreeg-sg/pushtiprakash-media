@@ -1,6 +1,6 @@
 ================================================================================
-FOLDER: src/assets/<tenantName>/   (Example: src/assets/pushtiprakash/)
-PURPOSE: Tenant-Specific Unique ID / Roll Number Allowlist (JSON Mode)
+FOLDER: src/assets/mock/<tenantName>/   (Example: src/assets/mock/pushtiprakash/)
+PURPOSE: Tenant-Specific Unique ID + Email Allowlist (JSON Mode)
 ================================================================================
 
 1. FILES IN THIS FOLDER
@@ -9,32 +9,35 @@ PURPOSE: Tenant-Specific Unique ID / Roll Number Allowlist (JSON Mode)
   * Usage: Used when auth_config.json sets:
       "requireUniqueId": true,
       "uniqueIdSource": "json",
-      "uniqueIdJsonPath": "assets/<tenantName>/uniqueId.json"
-  * Note: For large or private student/member lists, use
-    "uniqueIdSource": "supabase" instead and upload IDs to the private
-    allowed_unique_ids table in Supabase.
+      "uniqueIdJsonPath": "mock/<tenantName>/uniqueId.json"
+  * SECURITY NOTE: For Colleges / Institutions with private student lists,
+    ALWAYS prefer "uniqueIdSource": "supabase" and store pairs in the private
+    Supabase `allowed_unique_ids` table (zero public read access via RLS)
+    along with `tenant_settings.require_unique_id = TRUE`.
 
-2. SAMPLE JSON (src/assets/<tenantName>/uniqueId.json)
-------------------------------------------------------
+2. SAMPLE JSON (src/assets/mock/<tenantName>/uniqueId.json)
+-----------------------------------------------------------
+When `requireUniqueId: true`, the Login screen captures ONLY Unique ID and
+Email (Name, Mobile, and State are hidden and stored as NULL). BOTH `id` AND
+`email` must match the same active entry:
+
 {
-  "tenant": "mytenant",
-  "description": "Allowed Roll Numbers / Unique IDs for login",
+  "tenant": "mycollege",
+  "description": "Paired Roll Number / Unique ID and Email allowlist",
   "ids": [
-    "101",
-    "102",
-    "STU-2026-001",
-    "STU-2026-002"
+    { "id": "STU-2026-001", "email": "student1@college.edu", "active": true },
+    { "id": "STU-2026-002", "email": "student2@college.edu", "active": true }
   ]
 }
 
-(Also supports object items: [{"id": "101", "active": true}] — matching is
-case-insensitive and trimmed automatically.)
+(Matching is case-insensitive and trimmed automatically. Set "active": false
+to revoke a user without deleting the row.)
 
 3. STEP-BY-STEP FOR NEW TENANT
 ------------------------------
-Step 1: Rename/create folder src/assets/<your_tenant_slug>/.
-Step 2: Put your valid IDs inside uniqueId.json.
+Step 1: Rename/create folder src/assets/mock/<your_tenant_slug>/.
+Step 2: Put your paired { "id", "email", "active" } objects inside uniqueId.json.
 Step 3: In src/assets/mock/auth_config.json, set:
         "requireUniqueId": true,
         "uniqueIdSource": "json",
-        "uniqueIdJsonPath": "assets/<your_tenant_slug>/uniqueId.json"
+        "uniqueIdJsonPath": "mock/<your_tenant_slug>/uniqueId.json"
