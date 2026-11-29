@@ -3,9 +3,9 @@
   "month": 4,
   "monthName": "april",
   "hinduMonth": {
-    "en": "Chaitra / Vaishakh",
-    "hi": "चैत्र / वैशाख",
-    "gu": "ચૈત્ર / વૈશાખ"
+    "en": "Vikram Samvat 2083, Chaitra / Vaishakh",
+    "hi": "विक्रम संवत् २०८३, चैत्र / वैशाख",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, ચૈત્ર / વૈશાખ"
   },
   "days": [
     {
