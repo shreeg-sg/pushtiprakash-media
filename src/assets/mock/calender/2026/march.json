@@ -3,9 +3,9 @@
   "month": 3,
   "monthName": "march",
   "hinduMonth": {
-    "en": "Chaitra",
-    "hi": "चैत्र",
-    "gu": "ચૈત્ર"
+    "en": "Vikram Samvat 2082-2083, Chaitra",
+    "hi": "विक्रम संवत् २०८२-२०८३, चैत्र",
+    "gu": "વિક્રમ સંવત ૨૦૮૨-૨૦૮૩, ચૈત્ર"
   },
   "days": [
     {
