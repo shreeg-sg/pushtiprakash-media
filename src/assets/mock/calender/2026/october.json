@@ -3,9 +3,9 @@
   "month": 10,
   "monthName": "october",
   "hinduMonth": {
-    "en": "Ashwin / Kartik",
-    "hi": "आश्विन / कार्तिक",
-    "gu": "આસો / કારતક"
+    "en": "Vikram Samvat 2083, Ashwin / Kartik",
+    "hi": "विक्रम संवत् २०८३, आश्विन / कार्तिक",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, આસો / કારતક"
   },
   "days": [
     {
