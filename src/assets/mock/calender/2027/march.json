@@ -3,9 +3,9 @@
   "month": 3,
   "monthName": "march",
   "hinduMonth": {
-    "en": "Phalgun / Chaitra",
-    "hi": "फाल्गुन / चैत्र",
-    "gu": "ફાગણ / ચૈત્ર"
+    "en": "Vikram Samvat 2083, Phalgun / Chaitra",
+    "hi": "विक्रम संवत् २०८३, फाल्गुन / चैत्र",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, ફાગણ / ચૈત્ર"
   },
   "days": [
     {
