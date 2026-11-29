@@ -3,9 +3,9 @@
   "month": 1,
   "monthName": "january",
   "hinduMonth": {
-    "en": "Paush / Magh",
-    "hi": "पौष / माघ",
-    "gu": "પોષ / મહા"
+    "en": "Vikram Samvat 2083, Paush / Magh",
+    "hi": "विक्रम संवत् २०८३, पौष / माघ",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, પોષ / મહા"
   },
   "days": [
     {
