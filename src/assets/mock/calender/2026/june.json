@@ -3,9 +3,9 @@
   "month": 6,
   "monthName": "june",
   "hinduMonth": {
-    "en": "Vikram Samvat 2083, Adhik Jyeshtha / Nij Jyeshtha / Ashadh",
-    "hi": "विक्रम संवत् २०८३, अधिक ज्येष्ठ / निज ज्येष्ठ / आषाढ़",
-    "gu": "વિક્રમ સંવત ૨૦૮૩, અધિક જેઠ / નિજ જેઠ / અષાઢ"
+    "en": "Vikram Samvat 2083, Adhik Jyeshtha / Nij Jyeshtha",
+    "hi": "विक्रम संवत् २०८३, अधिक ज्येष्ठ / निज ज्येष्ठ",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, અધિક જેઠ / નિજ જેઠ"
   },
   "days": [
     {
