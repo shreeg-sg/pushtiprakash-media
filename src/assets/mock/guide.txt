@@ -111,3 +111,22 @@ FEATURE FLAGS & TENANT OPTIONS (v2026.12.2)
 3. updateBannerMessage.json:
    - Supports "order" (ascending sort) and "url" (internal "/tippani" or
      external "https://...") in addition to "targetBookId" / "targetChapterId".
+
+
+================================================================================
+ABOUT INFO OPTIONAL CREDITS (about_info.json)
+================================================================================
+You can optionally add a "credits" field to about_info.json. If omitted or empty,
+the Credits box stays hidden. Supports localized text OR an array of items:
+
+  "credits": {
+    "en": "Content curated by ShreeG Team & Contributors.",
+    "hi": "सामग्री संकलन: श्रीजी टीम एवं सहयोगीगण।",
+    "gu": "સામગ્રી સંકલન: શ્રીજી ટીમ અને સહયોગીઓ."
+  }
+
+OR structured list:
+  "credits": [
+    { "role": { "en": "Content Compilation" }, "name": { "en": "ShreeG Editorial Team" } },
+    { "role": { "en": "Audio Recitation" }, "name": { "en": "Vidwan Mandal" } }
+  ]
