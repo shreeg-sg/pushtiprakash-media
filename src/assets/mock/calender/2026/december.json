@@ -3,9 +3,9 @@
   "month": 12,
   "monthName": "december",
   "hinduMonth": {
-    "en": "Vikram Samvat 2083, Margashirsha / Paush",
-    "hi": "विक्रम संवत् २०८३, मार्गशीर्ष / पौष",
-    "gu": "વિક્રમ સંવત ૨૦૮૩, માગશર / પોષ"
+    "en": "Vikram Samvat 2083, Kartik / Margashirsha",
+    "hi": "विक्रम संवत् २०८३, कार्तिक / मार्गशीर्ष",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, કારતક / માગશર"
   },
   "days": [
     {
