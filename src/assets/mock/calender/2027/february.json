@@ -3,9 +3,9 @@
   "month": 2,
   "monthName": "february",
   "hinduMonth": {
-    "en": "Magh / Phalgun",
-    "hi": "माघ / फाल्गुन",
-    "gu": "મહા / ફાગણ"
+    "en": "Vikram Samvat 2083, Magh / Phalgun",
+    "hi": "विक्रम संवत् २०८३, माघ / फाल्गुन",
+    "gu": "વિક્રમ સંવત ૨૦૮૩, મહા / ફાગણ"
   },
   "days": [
     {
