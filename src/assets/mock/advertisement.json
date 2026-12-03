@@ -18,5 +18,15 @@
     "toDate": "2027-12-31",
     "url": "https://the-tech-bites.pages.dev/",
     "imagePath": "images/advertisement/banner_2.jpg"
+  },
+{
+    "id": "ad_3",
+    "uniqueName": "banner_3",
+    "order": 3,
+    "isEnabled": true,
+    "fromDate": "2026-11-01",
+    "toDate": "2027-12-31",
+    "url": "https://wa.me/918839040293?text=Namaste%2C%20I%20saw%20your%20Shakti%20Jyotish%20ad%20on%20the%20PushtiPrakash%20app%20and%20want%20to%20inquire%20about%20consultation.",
+    "imagePath": "images/advertisement/banner_3.jpg"
   }
 ]
