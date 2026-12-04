@@ -14,9 +14,9 @@
       "en": "Invocation to Shri Vallabhacharya"
     },
     "audioUrl": {
-      "hi": "audio/mangalacharanam.mp3",
-      "gu": "audio/mangalacharanam.mp3",
-      "en": "audio/mangalacharanam.mp3"
+      "hi": "audio/manglacharan.mp3",
+      "gu": "audio/manglacharan.mp3",
+      "en": "audio/manglacharan.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_mangalacharanam.json"
   },
@@ -35,9 +35,9 @@
       "en": "Revealed by Shri Agnikumar - 108 Divine Names of Shri Mahaprabhuji"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/sarvottam.mp3",
+      "gu": "audio/sarvottam.mp3",
+      "en": "audio/sarvottam.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_sarvottam_stotra.json"
   },
