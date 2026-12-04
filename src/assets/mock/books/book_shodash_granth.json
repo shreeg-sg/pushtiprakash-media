@@ -245,9 +245,9 @@
       "en": "10th Treatise - The Fourfold Goal of Life"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/chatushloki.mp3",
+      "gu": "audio/chatushloki.mp3",
+      "en": "audio/chatushloki.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_chatuhshloki.json"
   },
@@ -266,9 +266,9 @@
       "en": "11th Treatise - Cultivating Divine Devotion"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/bhaktivardhini.mp3",
+      "gu": "audio/bhaktivardhini.mp3",
+      "en": "audio/bhaktivardhini.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_bhaktivardhini.json"
   },
@@ -287,9 +287,9 @@
       "en": "12th Treatise - Differentiation of Speakers"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/jalbhed.mp3",
+      "gu": "audio/jalbhed.mp3",
+      "en": "audio/jalbhed.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_jalabheda.json"
   },
@@ -308,9 +308,9 @@
       "en": "13th Treatise - The Five Verses on Discourse"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/panchpadyani.mp3",
+      "gu": "audio/panchpadyani.mp3",
+      "en": "audio/panchpadyani.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_panchapadyani.json"
   },
@@ -329,9 +329,9 @@
       "en": "14th Treatise - Determination on Renunciation"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/sannyasnirnay.mp3",
+      "gu": "audio/sannyasnirnay.mp3",
+      "en": "audio/sannyasnirnay.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_sannyasa_nirnaya.json"
   },
@@ -350,9 +350,9 @@
       "en": "15th Treatise - Characteristics of Total Absorption"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/nirodhlakshnam.mp3",
+      "gu": "audio/nirodhlakshnam.mp3",
+      "en": "audio/nirodhlakshnam.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_nirodha_lakshanam.json"
   },
@@ -371,9 +371,9 @@
       "en": "16th Treatise - Fruit of Loving Devotional Service"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/sevafalam.mp3",
+      "gu": "audio/sevafalam.mp3",
+      "en": "audio/sevafalam.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_seva_phalam.json"
   }
