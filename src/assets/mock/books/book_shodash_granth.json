@@ -161,9 +161,9 @@
       "en": "6th Treatise - The Nine Jewels of Surrender"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/navratnam.mp3",
+      "gu": "audio/navratnam.mp3",
+      "en": "audio/navratnam.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_navaratnam.json"
   },
@@ -182,9 +182,9 @@
       "en": "7th Treatise - Admonition to the Inner Heart"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/antkaranprabodham.mp3",
+      "gu": "audio/antkaranprabodham.mp3",
+      "en": "audio/antkaranprabodham.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_antahkarana_prabodha.json"
   },
@@ -203,9 +203,9 @@
       "en": "8th Treatise - Discernment, Patience & Refuge"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/vivekdhairya.mp3",
+      "gu": "audio/vivekdhairya.mp3",
+      "en": "audio/vivekdhairya.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_viveka_dhairyashraya.json"
   },
@@ -224,9 +224,9 @@
       "en": "9th Treatise - Refuge in Shri Krishna"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/krishnashray.mp3",
+      "gu": "audio/krishnashray.mp3",
+      "en": "audio/krishnashray.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_krishnashraya.json"
   },
