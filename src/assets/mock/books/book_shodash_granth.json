@@ -56,9 +56,9 @@
       "en": "1st Treatise - Hymn to Shri Yamuna"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/yamunashtak.mp3",
+      "gu": "audio/yamunashtak.mp3",
+      "en": "audio/yamunashtak.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_yamunashtakam.json"
   },
@@ -77,9 +77,9 @@
       "en": "2nd Treatise - Knowledge for Seekers"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/balbodh.mp3",
+      "gu": "audio/balbodh.mp3",
+      "en": "audio/balbodh.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_balabodha.json"
   },
@@ -98,9 +98,9 @@
       "en": "3rd Treatise - The Pearl Necklace of Tenets"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/sidhantmuktavali.mp3",
+      "gu": "audio/sidhantmuktavali.mp3",
+      "en": "audio/sidhantmuktavali.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_siddhanta_muktavali.json"
   },
@@ -119,9 +119,9 @@
       "en": "4th Treatise - Distinction of the Three Souls"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/pushtipravah.mp3",
+      "gu": "audio/pushtipravah.mp3",
+      "en": "audio/pushtipravah.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_pushti_pravaha_maryada.json"
   },
@@ -140,9 +140,9 @@
       "en": "5th Treatise - Secret of Dedication"
     },
     "audioUrl": {
-      "hi": "",
-      "gu": "",
-      "en": ""
+      "hi": "audio/sidhantrahasya.mp3",
+      "gu": "audio/sidhantrahasya.mp3",
+      "en": "audio/sidhantrahasya.mp3"
     },
     "contentUrl": "chapters/book_shodash_granth/ch_sg_siddhanta_rahasya.json"
   },
