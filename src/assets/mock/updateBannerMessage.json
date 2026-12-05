@@ -59,7 +59,7 @@
     "order": 3,
     "startDate": "2026-11-20",
     "endDate": "2026-12-31",
-    "isNew": true,
+    "isNew": false,
     "isEnabled": true,
     "url": "https://forms.gle/BRtPfNZmnmXBqgUk6",
     "actionLabel": {
