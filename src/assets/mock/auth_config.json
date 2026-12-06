@@ -28,5 +28,6 @@
   },
   "enableGoogleSignIn": true,
   "allowManualLogin": false,
-  "oauthRedirectUrl": "com.pushtiprakash.reader://login-callback"
+  "oauthRedirectUrl": "com.pushtiprakash.reader://login-callback",
+"googleWebClientId": "508742801157-3pl3jlq6oa0197sk3vdq5i3fslb1o42k.apps.googleusercontent.com.apps.googleusercontent.com"
 }
