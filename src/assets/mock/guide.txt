@@ -11,7 +11,7 @@ PURPOSE: Master Runtime Configuration Files for Your White-Label App
 4) ui_translations.json      -> All UI & Login screen labels per language
 5) books.json                -> Lightweight book catalog (points to books/<book_id>.json)
 6) updateBannerMessage.json  -> Sticky dashboard banners (date-based, NEW badge, deep links)
-7) about_info.json           -> Organization description, email, website & feedback links
+7) about_info.json           -> Organization description & credits (supports Safe HTML <b>, <i>, <u>, <br>), email, website & feedback links
 8) notification_schedules.json -> Local mobile reading reminders
 9) advertisement.json        -> Sticky bottom ad carousel settings
 
@@ -130,3 +130,58 @@ OR structured list:
     { "role": { "en": "Content Compilation" }, "name": { "en": "ShreeG Editorial Team" } },
     { "role": { "en": "Audio Recitation" }, "name": { "en": "Vidwan Mandal" } }
   ]
+
+
+================================================================================
+STATE / CLASS-BRANCH SEGREGATION, UNIQUE ID BOOKS & CONDITIONAL FLAGS (v2026.12.2)
+================================================================================
+1. app_identity.json -> "features" (all optional; backward-compatible defaults):
+   {
+     "features": {
+       "isEducational": false,      // true: Login swaps State with Class/Branch from ui_translations.json
+       "enableTts": true,           // false: hides TTS fallback & badges
+       "enableAudio": true,         // false: hides recorded MP3 player
+       "enableCalendar": true,      // false: hides Calendar in sidebar & blocks /calender route
+       "enableHinduCalendar": true, // false: hides Hindu month, tithi & paksha overlays
+       "enableAds": true,           // false: skips advertisement.json & hides ad footer
+       "enableBanners": true,       // false: skips updateBannerMessage.json & hides announcements
+       "enableNotifications": true  // false: skips notification_schedules.json & cancels alerts
+     }
+   }
+
+2. Educational Login keys in ui_translations.json (used when isEducational = true):
+   "login_class_branch_label":       { "en": "Class / Branch", "hi": "कक्षा / शाखा", "gu": "વર્ગ / શાખા" },
+   "login_class_branch_placeholder": { "en": "Select Class / Branch", "hi": "कक्षा / शाखा चुनें", "gu": "વર્ગ / શાખા પસંદ કરો" },
+   "login_err_class_branch":         { "en": "Please select your Class / Branch.", "hi": "कृपया अपनी कक्षा / शाखा चुनें।", "gu": "કૃપા કરીને તમારો વર્ગ / શાખા પસંદ કરો." },
+   "login_class_branch_list":        ["Class 10", "Class 11", "Class 12"]
+
+   Note: When requireUniqueId = true AND isEducational = true, Class/Branch shows
+   as a non-mandatory dropdown. If uniqueId.json or Supabase allowed_unique_ids
+   already defines a "state" for that user, that value takes priority automatically.
+
+3. State / Class-Branch Segregation ("states" attribute):
+   Add optional "states": ["Maharashtra", "Gujarat"] (or ["FY BSc", "SY BSc"]) to:
+   - books.json (books)
+   - books/<book_id>.json (chapters)
+   - updateBannerMessage.json (banners)
+   - notification_schedules.json (mobile notifications & dated calendar alerts)
+   - advertisement.json (ads)
+   - calender/<year>/<month>.json -> days[].events[] (calendar events)
+
+   Rule: Omitted, empty [], or ["All"] -> visible to everyone.
+         User with no state selected -> treated as All.
+
+4. User-Specific Books ("allowedUniqueIds" — subscription-ready):
+   Add optional "allowedUniqueIds": ["STU-2026-001", "SUB-0042"] to any book/chapter.
+   - Primary check: if allowedUniqueIds is set (and not "All"), ONLY matching
+     uniqueId users see it (unlocks regardless of state).
+   - Fallback check: if allowedUniqueIds is omitted/empty/"All", normal "states"
+     filtering applies.
+
+5. Free Google / Gmail Single Sign-In (auth_config.json):
+   "enableGoogleSignIn": true,
+   "allowManualLogin": true,
+   "oauthRedirectUrl": "com.pushtiprakash.reader://login-callback"
+   - Requires enabling Google Provider in Supabase Auth and adding
+     `<your-app-id>://login-callback` to Supabase Redirect URLs, plus running
+     the latest `docs/supabase_setup.sql` (adds `get_existing_user_profile`).

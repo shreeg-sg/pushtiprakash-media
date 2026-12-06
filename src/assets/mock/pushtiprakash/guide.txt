@@ -17,15 +17,16 @@ PURPOSE: Tenant-Specific Unique ID + Email Allowlist (JSON Mode)
 
 2. SAMPLE JSON (src/assets/mock/<tenantName>/uniqueId.json)
 -----------------------------------------------------------
-When `requireUniqueId: true`, the Login screen captures ONLY Unique ID and
-Email (Name, Mobile, and State are hidden and stored as NULL). BOTH `id` AND
-`email` must match the same active entry:
+When `requireUniqueId: true`, the Login screen captures Unique ID and Email
+as mandatory (plus an optional Class/Branch dropdown when `isEducational: true`).
+BOTH `id` AND `email` must match the same active entry. If optional `state`
+(aliases: `branch`, `class`) is set here, it takes priority over the dropdown:
 
 {
   "tenant": "mycollege",
   "description": "Paired Roll Number / Unique ID and Email allowlist",
   "ids": [
-    { "id": "STU-2026-001", "email": "student1@college.edu", "active": true },
+    { "id": "STU-2026-001", "email": "student1@college.edu", "state": "FY BSc", "active": true },
     { "id": "STU-2026-002", "email": "student2@college.edu", "active": true }
   ]
 }

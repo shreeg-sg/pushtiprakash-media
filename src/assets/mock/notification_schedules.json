@@ -1,77 +1,348 @@
 [
-    {
-      "id": 101,
-      "isEnabled": true,
-      "title": {
-        "hi": "प्रातः स्मरण - पुष्टिप्रकाश",
-        "gu": "પ્રાતઃ સ્મરણ - પુષ્ટિપ્રકાશ",
-        "en": "Morning Reading - PushtiPrakash"
-      },
-      "body": {
-        "hi": "मंगलाचरण का पाठ और श्रवण करने का समय।",
-        "gu": "મંગલાચરણ નો પાઠ અને શ્રવણ કરવાનો સમય.",
-        "en": "Start your morning with Mangalacharanm."
-      },
-      "hour": 7,
-      "minute": 30,
-      "repeatsDaily": true,
-      "targetBookId": "book_shodash_granth",
-      "targetChapterId": "ch_sg_mangalacharanam"
+  {
+    "id": 101,
+    "isEnabled": true,
+    "title": {
+      "hi": "प्रातः स्मरण - पुष्टिप्रकाश",
+      "gu": "પ્રાતઃ સ્મરણ - પુષ્ટિપ્રકાશ",
+      "en": "Morning Reading - PushtiPrakash"
     },
-    {
-      "id": 102,
-      "isEnabled": true,
-      "title": {
-        "hi": "सांध्य पठन अनुस्मारक",
-        "gu": "સાંજનું વાંચન રીમાઇન્ડર",
-        "en": "Evening Reflection Reminder"
-      },
-      "body": {
-        "hi": "आज का अध्याय पढ़ना न भूलें।",
-        "gu": "આજનું પ્રકરણ વાંચવાનું ભૂલશો નહીં.",
-        "en": "Take 5 minutes for your evening chapter reading."
-      },
-      "hour": 19,
-      "minute": 30,
-      "repeatsDaily": true
+    "body": {
+      "hi": "मंगलाचरण का पाठ और श्रवण करने का समय।",
+      "gu": "મંગલાચરણ નો પાઠ અને શ્રવણ કરવાનો સમય.",
+      "en": "Start your morning with Mangalacharanm."
     },
-    {
-      "id": 103,
-      "isEnabled": true,
-       "title": {
-    "hi": "दोपहर का शांत स्मरण 🙏",
-    "gu": "બપોરનું શાંત સ્મરણ 🙏",
-    "en": "Peaceful Afternoon Reflection 🙏"
+    "hour": 7,
+    "minute": 30,
+    "repeatsDaily": true,
+    "targetBookId": "book_shodash_granth",
+    "targetChapterId": "ch_sg_mangalacharanam"
   },
-  "body": {
-    "hi": "विश्राम के इन पलों में प्रभु का मधुर स्मरण करें। सुनें या पढ़ें — पुष्टिप्रकाश के साथ।",
-    "gu": "વિશ્રામના આ સમયે પ્રભુનું મધુર સ્મરણ કરો. સાંભળો કે વાંચો — પુષ્ટિપ્રકાશ સાથે.",
-    "en": "Take a quiet moment to rest and listen to a sacred recitation on PushtiPrakash."
-  },
-      "hour": 13,
-      "minute": 30,
-      "repeatsDaily": true,
-      "targetBookId": "book_shodash_granth",
-      "targetChapterId": "ch_sg_sarvottam_stotra"
+  {
+    "id": 102,
+    "isEnabled": true,
+    "title": {
+      "hi": "सांध्य पठन अनुस्मारक",
+      "gu": "સાંજનું વાંચન રીમાઇન્ડર",
+      "en": "Evening Reflection Reminder"
     },
-    {
-      "id": 201,
-      "isEnabled": true,
-      "title": {
-        "hi": "प्रबोधिनी एकादशी (तुलसी विवाह)",
-        "gu": "પ્રબોધિની એકાદશી",
-        "en": "Prabodhini Ekadashi"
-      },
-      "body": {
-        "hi": "आज प्रबोधिनी एकादशी का पावन पर्व है। श्री यमुनाष्टकम् का पाठ करें।",
-        "gu": "આજે પ્રબોધિની એકાદશીનો પવિત્ર પર્વ છે.",
-        "en": "Today is Prabodhini Ekadashi. Read Shri Yamunashtakam."
-      },
-      "date": "2026-11-20",
-      "hour": 6,
-      "minute": 0,
-      "targetBookId": "book_shodash_granth",
-      "targetChapterId": "ch_sg_yamunashtakam"
-    }
-  ]
-  
+    "body": {
+      "hi": "आज का अध्याय पढ़ना न भूलें।",
+      "gu": "આજનું પ્રકરણ વાંચવાનું ભૂલશો નહીં.",
+      "en": "Take 5 minutes for your evening chapter reading."
+    },
+    "hour": 19,
+    "minute": 30,
+    "repeatsDaily": true
+  },
+  {
+    "id": 103,
+    "isEnabled": true,
+    "title": {
+      "hi": "दोपहर का शांत स्मरण 🙏",
+      "gu": "બપોરનું શાંત સ્મરણ 🙏",
+      "en": "Peaceful Afternoon Reflection 🙏"
+    },
+    "body": {
+      "hi": "विश्राम के इन पलों में प्रभु का मधुर स्मरण करें। सुनें या पढ़ें — पुष्टिप्रकाश के साथ।",
+      "gu": "વિશ્રામના આ સમયે પ્રભુનું મધુર સ્મરણ કરો. સાંભળો કે વાંચો — પુષ્ટિપ્રકાશ સાથે.",
+      "en": "Take a quiet moment to rest and listen to a sacred recitation on PushtiPrakash."
+    },
+    "hour": 13,
+    "minute": 30,
+    "repeatsDaily": true,
+    "targetBookId": "book_shodash_granth",
+    "targetChapterId": "ch_sg_sarvottam_stotra"
+  },
+  {
+    "id": 201,
+    "isEnabled": true,
+    "title": {
+      "hi": "प्रबोधिनी एकादशी (तुलसी विवाह)",
+      "gu": "પ્રબોધિની એકાદશી",
+      "en": "Prabodhini Ekadashi"
+    },
+    "body": {
+      "hi": "आज प्रबोधिनी एकादशी का पावन पर्व है। श्री यमुनाष्टकम् का पाठ करें।",
+      "gu": "આજે પ્રબોધિની એકાદશીનો પવિત્ર પર્વ છે.",
+      "en": "Today is Prabodhini Ekadashi. Read Shri Yamunashtakam."
+    },
+    "date": "2026-11-20",
+    "hour": 6,
+    "minute": 0,
+    "targetBookId": "book_shodash_granth",
+    "targetChapterId": "ch_sg_yamunashtakam"
+  },
+  {
+    "id": 3001,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल मोक्षदा एकादशी का पावन व्रत है।",
+      "gu": "કાલે મોક્ષદા એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Mokshada Ekadashi."
+    },
+    "date": "2026-12-19",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3002,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज मोक्षदा एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે મોક્ષદા એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Mokshada Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2026-12-20",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3003,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल सफला एकादशी का पावन व्रत है।",
+      "gu": "કાલે સફલા એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Saphala Ekadashi."
+    },
+    "date": "2027-01-02",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3004,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज सफला एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે સફલા એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Saphala Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-01-03",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3005,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल पुत्रदा एकादशी का पावन व्रत है।",
+      "gu": "કાલે પુત્રદા એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Putrada Ekadashi."
+    },
+    "date": "2027-01-18",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3006,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज पुत्रदा एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે પુત્રદા એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Putrada Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-01-19",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3007,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल षट्तिला एकादशी का पावन व्रत है।",
+      "gu": "કાલે ષટ્તિલા એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Shattila Ekadashi."
+    },
+    "date": "2027-02-01",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3008,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज षट्तिला एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે ષટ્તિલા એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Shattila Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-02-02",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3009,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल जया एकादशी का पावन व्रत है।",
+      "gu": "કાલે જયા એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Jaya Ekadashi."
+    },
+    "date": "2027-02-16",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3010,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज जया एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે જયા એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Jaya Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-02-17",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3011,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल विजया एकादशी का पावन व्रत है।",
+      "gu": "કાલે વિજયા એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Vijaya Ekadashi."
+    },
+    "date": "2027-03-03",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3012,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज विजया एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે વિજયા એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Vijaya Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-03-04",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3013,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल आमलकी (कुंज) एकादशी का पावन व्रत है।",
+      "gu": "કાલે આમલકી (કુંજ) એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Aamalakee (kunj) Ekadashi."
+    },
+    "date": "2027-03-17",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3014,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज आमलकी (कुंज) एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે આમલકી (કુંજ) એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Aamalakee (kunj) Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-03-18",
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "id": 3015,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल एकादशी है 🙏",
+      "gu": "કાલે એકાદશી છે 🙏",
+      "en": "Tomorrow is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "कल पापमोचिनी एकादशी का पावन व्रत है।",
+      "gu": "કાલે પાપમોચિની એકાદશી નું પાવન વ્રત છે.",
+      "en": "Tomorrow is the sacred Papamochinee Ekadashi."
+    },
+    "date": "2027-04-01",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3016,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज एकादशी है 🙏",
+      "gu": "આજે એકાદશી છે 🙏",
+      "en": "Today is Ekadashi 🙏"
+    },
+    "body": {
+      "hi": "आज पापमोचिनी एकादशी का पावन पर्व है। प्रभु स्मरण करें।",
+      "gu": "આજે પાપમોચિની એકાદશી નો પાવન પર્વ છે. પ્રભુ સ્મરણ કરો.",
+      "en": "Today is Papamochinee Ekadashi. Spend a peaceful moment in remembrance."
+    },
+    "date": "2027-04-02",
+    "hour": 8,
+    "minute": 0
+  }
+]

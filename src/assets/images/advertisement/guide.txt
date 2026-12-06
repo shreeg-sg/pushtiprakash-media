@@ -34,3 +34,16 @@ Step 2: Upload the image into src/assets/images/advertisement/.
 Step 3: Add a matching entry in src/assets/mock/advertisement.json with
         "imagePath": "images/advertisement/<your_file>.jpg".
 Step 4: Set "isEnabled": false in advertisement.json to hide an ad anytime.
+
+4. STATE SEGREGATION & CONDITIONAL ADS (v2026.12.2)
+---------------------------------------------------
+- Add optional "states": ["Maharashtra", "Gujarat"] to show an ad only to
+  selected states/branches (omit or use ["All"] to show to everyone).
+- Set "features.enableAds": false in app_identity.json to disable ads
+  completely for a tenant (skips fetching advertisement.json).
+
+5. DISPLAY SCALING (NO CROPPING)
+--------------------------------
+- Ad banners render with `object-fit: contain` on a transparent background:
+  if the image height fits first, transparent space appears on the left/right;
+  if width fits first, transparent space appears at the top/bottom.

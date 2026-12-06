@@ -25,5 +25,8 @@
     "state": {
       "required": false
     }
-  }
+  },
+  "enableGoogleSignIn": false,
+  "allowManualLogin": true,
+  "oauthRedirectUrl": "com.pushtiprakash.reader://login-callback"
 }

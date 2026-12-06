@@ -45,3 +45,9 @@ Step 2: Add each chapter's metadata and point "contentUrl" to
         "mock/chapters/<book_id>/<chapter_id>.json".
 Step 3: In src/assets/mock/books.json, set "chapterCount" and
         "chaptersUrl": "mock/books/<book_id>.json" (with "chapters": []).
+
+4. OPTIONAL SEGREGATION ATTRIBUTES (v2026.12.2)
+-----------------------------------------------
+Each chapter object optionally supports:
+- "states": ["Maharashtra", "Gujarat"]   (or Class/Branch values; omit or ["All"] for everyone)
+- "allowedUniqueIds": ["STU-2026-001"]   (Primary check: unlocks for matching user regardless of state)

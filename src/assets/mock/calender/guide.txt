@@ -1,17 +1,17 @@
 ================================================================================
-FOLDER: src/assets/mock/calendar/
+FOLDER: src/assets/mock/calender/
 PURPOSE: Tippani Monthly Gregorian + Hindu Tithi Calendar & Events
 ================================================================================
 
-1. FOLDER STRUCTURE (Important: folder name is 'calendar', not 'calender')
+1. FOLDER STRUCTURE (Canonical folder name in app is 'calender')
 ------------------------------------------------------------------------
-src/assets/mock/calendar/
+src/assets/mock/calender/
   └── <year>/                (e.g., 2026, 2027)
         ├── january.json
         ├── february.json
         └── ...              (lowercase English month names)
 
-2. SAMPLE JSON (src/assets/mock/calendar/2026/november.json)
+2. SAMPLE JSON (src/assets/mock/calender/2026/november.json)
 ------------------------------------------------------------
 {
   "year": 2026,
@@ -54,7 +54,7 @@ src/assets/mock/calendar/
 
 3. STEP-BY-STEP FOR NEW TENANT
 ------------------------------
-Step 1: Create a year folder (e.g., 2026/) under src/assets/mock/calendar/.
+Step 1: Create a year folder (e.g., 2026/) under src/assets/mock/calender/.
 Step 2: Add lowercase <month>.json files (e.g., november.json, december.json).
 Step 3: Populate "days" (1..31) with "hinduDay", "hinduTithiShort", and optional
         "events" (with optional targetBookId/targetChapterId deep links).
@@ -105,3 +105,20 @@ event), and optional multi-day "endDate" ranges:
     }
   ]
 }
+
+
+======================================================================
+STATE / CLASS-BRANCH SEGREGATION & CONDITIONAL HINDU CALENDAR (v2026.12.2)
+======================================================================
+1. Optional "states" on any event inside days[].events[]:
+   {
+     "id": "evt_fy_exam",
+     "category": "exam",
+     "states": ["FY BSc"],
+     "title": { "en": "FY BSc Practical Exam" }
+   }
+   - Omit "states" or use ["All"] to show the event to all users.
+2. Set "features.enableHinduCalendar": false in app_identity.json to hide
+   Hindu month, tithi, and paksha overlays across the entire calendar UI.
+3. Set "features.enableCalendar": false in app_identity.json to hide the
+   Calendar tab in the sidebar and block direct /calender navigation.

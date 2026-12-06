@@ -121,17 +121,32 @@ CDNs (jsDelivr, Cloudflare) and mobile WebViews cache media aggressively. Whenev
 * **Feature Flags (`src/assets/mock/app_identity.json`):**
   ```json
   "features": {
+    "isEducational": false,
     "enableTts": true,
     "enableAudio": true,
-    "enableCalendar": true
+    "enableCalendar": true,
+    "enableHinduCalendar": true,
+    "enableAds": true,
+    "enableBanners": true,
+    "enableNotifications": true
   }
   ```
   Set `"enableTts": false` for educational organizations that do not require Text-to-Speech (hides the TTS dock when no MP3 is attached and hides TTS badges on chapter rows).
 * **Paired Unique ID + Email Login (`src/assets/mock/auth_config.json`):**
   * `"requireUniqueId": false` (Temple/open mode): Captures Name, Email, Mobile, and State; Unique ID field is hidden.
-  * `"requireUniqueId": true` (College/org mode): Captures **only** Unique ID + Email (other fields hidden and stored as `NULL`), and requires **both** to match the same active record in Supabase `allowed_unique_ids` (recommended) or `src/assets/mock/<tenant>/uniqueId.json`.
+  * `"requireUniqueId": true` (College/org mode): Captures Unique ID + Email as mandatory (and optional Class/Branch when `isEducational: true`). Requires **both** Unique ID and Email to match the same active record in Supabase `allowed_unique_ids` (recommended) or `src/assets/mock/<tenant>/uniqueId.json`. If `state` is present on that record, it takes priority over the dropdown.
 * **Flexible Calendar (`src/assets/mock/calendar/<year>/<month>.json`):**
   * Omit `hinduMonth`, `hinduDay`, `hinduTithiShort`, and `paksha` for a clean Gregorian Academic Calendar.
   * Supports optional `shortLabel` in date cells, event `category` badges (`exam`, `holiday`, `academic`, `utsav`, `event`), and multi-day `endDate` ranges.
 * **Announcement Banners (`src/assets/mock/updateBannerMessage.json`):**
   * Supports `order` (ascending sort) and clickable `url` (internal routes like `"/tippani"` or external `https://` links) alongside `targetBookId` / `targetChapterId`.
+* **State / Class-Branch Segregation (`states`):** Add optional `"states": ["Maharashtra", "Gujarat"]` (or Class/Branch values for educational tenants) to books, chapters, banners, ads, notifications, and calendar events. Omitted, empty, or `"All"` shows to everyone; users with no state see all state-scoped items.
+* **User-Specific Books (`allowedUniqueIds`):** Add optional `"allowedUniqueIds": ["STU-2026-001"]` to books or chapters. Unique ID is the **primary** check (unlocks regardless of state); if omitted or `"All"`, normal `states` filtering applies.
+* **Educational Dropdown (`ui_translations.json`):** When `features.isEducational` is `true`, set `login_class_branch_label`, `login_class_branch_placeholder`, `login_err_class_branch`, and `"login_class_branch_list": ["Class 10", "Class 11", "FY BSc"]`.
+* **Conditional Modules:** Optional files (`advertisement.json`, `updateBannerMessage.json`, `notification_schedules.json`, `calender/`, `auth_config.json`) can be disabled via `app_identity.json -> features` or omitted without breaking the app.
+* **Free Google / Gmail Single Sign-In (`src/assets/mock/auth_config.json`):**
+  * Set `"enableGoogleSignIn": true` (and optional `"allowManualLogin": false` for Google-only login) plus `"oauthRedirectUrl": "<your-app-id>://login-callback"`.
+  * Google pre-fills verified **Name + Email** (Email locked); returning users auto-fill saved State/Mobile via Supabase `get_existing_user_profile` and go straight to Dashboard in 1 tap, while new users select State (or Class/Branch) and optional Mobile once.
+* **Advertisement Banner Scaling (`src/assets/images/advertisement/`):**
+  * Ad images render with `object-fit: contain` on a transparent container — fitting height first (transparent sides) or width first (transparent top/bottom) so banners are never cropped.
+* **Active Users Statistics Pie Chart (`About Us`):** Displays a lightweight SVG Donut Chart at the bottom of the About Us page showing total active users in the center and the Top 5 states (or Classes/Branches) + **Other** percentage breakdown via `get_tenant_active_user_stats` (toggleable via `features.enableAboutStats` in `app_identity.json`, zero PII exposed).

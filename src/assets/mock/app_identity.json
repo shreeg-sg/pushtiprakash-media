@@ -18,10 +18,16 @@
     "textPrimary": "#2C1810",
     "textSecondary": "#6E4F42"
   },
-  "developerCredit": "\u00A9 2026 by ShreeG",
+  "developerCredit": "© 2026 by ShreeG",
   "features": {
+    "isEducational": false,
     "enableTts": true,
     "enableAudio": true,
-    "enableCalendar": true
+    "enableCalendar": true,
+    "enableHinduCalendar": true,
+    "enableAds": true,
+    "enableBanners": true,
+    "enableNotifications": true,
+    "enableAboutStats": true
   }
 }

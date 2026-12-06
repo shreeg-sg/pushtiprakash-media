@@ -398,5 +398,100 @@
     "hi": "लॉगिन नहीं हो सका। कृपया अपना विवरण जाँचें।",
     "gu": "લોગિન થઈ શક્યું નથી. કૃપા કરીને તમારી વિગતો તપાસો.",
     "en": "Unable to login. Please verify your details."
+  },
+  "login_class_branch_label": {
+    "hi": "कक्षा / शाखा",
+    "gu": "વર્ગ / શાખા",
+    "en": "Class / Branch"
+  },
+  "login_class_branch_placeholder": {
+    "hi": "कक्षा / शाखा चुनें",
+    "gu": "વર્ગ / શાખા પસંદ કરો",
+    "en": "Select Class / Branch"
+  },
+  "login_err_class_branch": {
+    "hi": "कृपया अपनी कक्षा / शाखा चुनें।",
+    "gu": "કૃપા કરીને તમારો વર્ગ / શાખા પસંદ કરો.",
+    "en": "Please select your Class / Branch."
+  },
+  "login_class_branch_list": [
+    "Class 10",
+    "Class 11",
+    "Class 12"
+  ],
+  "no_books_for_user": {
+    "hi": "आपके प्रोफ़ाइल के लिए अभी कोई पुस्तक उपलब्ध नहीं है।",
+    "gu": "તમારી પ્રોફાઇલ માટે હાલમાં કોઈ પુસ્તક ઉપલબ્ધ નથી.",
+    "en": "No books available right now."
+  },
+  "no_books_for_user_hint": {
+    "hi": "रिफ्रेश करने के लिए नीचे स्वाइप करें या अपने एडमिन से संपर्क करें।",
+    "gu": "રિફ્રેશ કરવા માટે નીચે સ્વાઇપ કરો અથવા તમારા એડમિનનો સંપર્ક કરો.",
+    "en": "Pull down to refresh or check with your administrator."
+  },
+  "login_google_button": {
+    "hi": "Google से जारी रखें",
+    "gu": "Google સાથે ચાલુ રાખો",
+    "en": "Continue with Google"
+  },
+  "login_or_divider": {
+    "hi": "या",
+    "gu": "અથવા",
+    "en": "OR"
+  },
+  "login_google_verified_hint": {
+    "hi": "Google से सत्यापित। जारी रखने के लिए कृपया अपना विवरण पूरा करें।",
+    "gu": "Google થી ચકાસાયેલ. આગળ વધવા કૃપા કરીને તમારી વિગતો પૂર્ણ કરો.",
+    "en": "Verified with Google. Please complete your details to continue."
+  },
+  "login_google_switch_account": {
+    "hi": "खाता बदलें",
+    "gu": "ખાતું બદલો",
+    "en": "Switch account"
+  },
+  "login_complete_profile_button": {
+    "hi": "जारी रखें",
+    "gu": "ચાલુ રાખો",
+    "en": "Continue"
+  },
+  "about_stats_heading": {
+    "hi": "सक्रिय पाठक वर्ग",
+    "gu": "સક્રિય વાચક વર્ગ",
+    "en": "Active Users by State"
+  },
+  "about_stats_active_users": {
+    "hi": "सक्रिय उपयोगकर्ता",
+    "gu": "સક્રિય વપરાશકર્તાઓ",
+    "en": "Active Users"
+  },
+  "about_stats_other": {
+    "hi": "अन्य",
+    "gu": "અન્ય",
+    "en": "Other"
+  },
+  "about_stats_heading_educational": {
+    "hi": "सक्रिय छात्र वर्ग (कक्षा / शाखा)",
+    "gu": "સક્રિય વિદ્યાર્થી વર્ગ (વર્ગ / શાખા)",
+    "en": "Active Users by Class / Branch"
+  },
+  "profile_title": {
+    "hi": "खाता",
+    "gu": "ખાતું",
+    "en": "Account"
+  },
+  "profile_last_login_label": {
+    "hi": "अंतिम लॉगिन",
+    "gu": "છેલ્લું લોગિન",
+    "en": "Last Login"
+  },
+  "notif_disabled_hint": {
+    "en": "Notifications are turned off. Enable them in phone settings to receive Ekadashi and app alerts.",
+    "hi": "सूचनाएँ बंद हैं। एकादशी और ऐप अलर्ट प्राप्त करने के लिए फ़ोन सेटिंग्स में इन्हें चालू करें।",
+    "gu": "નોટિફિકેશન બંધ છે. એકાદશી અને એપ એલર્ટ મેળવવા માટે ફોન સેટિંગ્સમાં તેને ચાલુ કરો."
+  },
+  "notif_open_settings": {
+    "en": "Open Notification Settings",
+    "hi": "सूचना सेटिंग्स खोलें",
+    "gu": "નોટિફિકેશન સેટિંગ્સ ખોલો"
   }
 }
