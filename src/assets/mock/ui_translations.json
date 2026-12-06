@@ -460,9 +460,9 @@
     "en": "Active Users by State"
   },
   "about_stats_active_users": {
-    "hi": "सक्रिय उपयोगकर्ता",
-    "gu": "સક્રિય વપરાશકર્તાઓ",
-    "en": "Active Users"
+    "hi": "उपयोगकर्ता",
+    "gu": "વપરાશકર્તાઓ",
+    "en": "Users"
   },
   "about_stats_other": {
     "hi": "अन्य",
