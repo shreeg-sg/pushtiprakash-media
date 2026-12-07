@@ -45,9 +45,9 @@
     "en": "Books & Chapters"
   },
   "nav_logout": {
-    "hi": "लॉगआउट / खाता बदलें",
-    "gu": "લોગઆઉટ / ખાતું બદલો",
-    "en": "Switch Account / Logout"
+    "hi": "लॉगआउट",
+    "gu": "લોગઆઉટ",
+    "en": "Logout"
   },
   "logout_confirm_title": {
     "hi": "लॉगआउट",
