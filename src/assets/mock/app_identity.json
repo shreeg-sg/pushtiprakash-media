@@ -29,5 +29,23 @@
     "enableBanners": true,
     "enableNotifications": true,
     "enableAboutStats": true
+  },
+  "appUpdate": {
+    "enabled": true,
+    "latestVersion": "2026.12.3",
+    "minRequiredVersion": "2026.12.1",
+    "androidStoreUrl": "https://play.google.com/store/apps/details?id=com.pushtiprakash.reader",
+    "iosStoreUrl": "",
+    "title": {
+      "en": "Update Available",
+      "hi": "नया अपडेट उपलब्ध है",
+      "gu": "નવું અપડેટ ઉપલબ્ધ છે"
+    },
+    "message": {
+      "en": "A newer version of PushtiPrakash is available with the latest fixes and improvements.",
+      "hi": "बेहतर अनुभव और नई सुविधाओं के लिए कृपया पुष्टिप्रकाश ऐप को अपडेट करें।",
+      "gu": "વધુ સારા અનુભવ અને નવા સુધારાઓ માટે કૃપા કરીને પુષ્ટિપ્રકાશ એપ અપડેટ કરો."
+    }
   }
+
 }
