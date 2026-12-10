@@ -493,5 +493,90 @@
     "en": "Open Notification Settings",
     "hi": "सूचना सेटिंग्स खोलें",
     "gu": "નોટિફિકેશન સેટિંગ્સ ખોલો"
+  },
+  "delete_account_button": {
+    "hi": "खाता हटाएँ",
+    "gu": "ખાતું કાઢી નાખો",
+    "en": "Delete Account"
+  },
+  "delete_account_confirm_title": {
+    "hi": "खाता हटाएँ",
+    "gu": "ખાતું કાઢી નાખો",
+    "en": "Delete Account"
+  },
+  "delete_account_confirm_message": {
+    "hi": "इससे इस डिवाइस से आपका खाता विवरण और स्थानीय बुकमार्क स्थायी रूप से हट जाएंगे।",
+    "gu": "આનાથી આ ઉપકરણમાંથી તમારી ખાતાની વિગતો અને સ્થાનિક બુકમાર્ક્સ કાયમી ધોરણે દૂર થઈ જશે.",
+    "en": "This will permanently remove your account details and local bookmarks from this device."
+  },
+  "delete_account_code_prompt": {
+    "hi": "पुष्टि करने के लिए नीचे {code} दर्ज करें।",
+    "gu": "પુષ્ટિ કરવા માટે નીચે {code} દાખલ કરો.",
+    "en": "Enter {code} below to confirm."
+  },
+  "delete_account_code_placeholder": {
+    "hi": "3 अंकों का कोड दर्ज करें",
+    "gu": "3 અંકનો કોડ દાખલ કરો",
+    "en": "Enter 3-digit code"
+  },
+  "delete_account_code_mismatch": {
+    "hi": "सत्यापन कोड मेल नहीं खाता।",
+    "gu": "ચકાસણી કોડ મેળ ખાતો નથી.",
+    "en": "Verification code does not match."
+  },
+  "delete_account_success": {
+    "hi": "आपका खाता हटा दिया गया है।",
+    "gu": "તમારું ખાતું કાઢી નાખવામાં આવ્યું છે.",
+    "en": "Your account has been deleted."
+  },
+  "delete_account_offline": {
+    "hi": "अपना खाता हटाने के लिए इंटरनेट कनेक्शन आवश्यक है।",
+    "gu": "તમારું ખાતું કાઢી નાખવા માટે ઇન્ટરનેટ કનેક્શન જરૂરી છે.",
+    "en": "Internet connection is required to delete your account."
+  },
+  "delete_account_failed": {
+    "hi": "अभी आपका खाता नहीं हटाया जा सका। कृपया पुनः प्रयास करें।",
+    "gu": "હાલમાં તમારું ખાતું કાઢી શકાયું નથી. કૃપા કરીને ફરી પ્રયાસ કરો.",
+    "en": "Could not delete your account right now. Please try again."
+  },
+  "nav_share_app": {
+    "hi": "ऐप शेयर करें",
+    "gu": "એપ શેર કરો",
+    "en": "Share App"
+  },
+  "share_app_message": {
+    "hi": "इस ऐप पर पवित्र ग्रंथ और टिप्पणी पढ़ें और सुनें।",
+    "gu": "આ એપ પર પવિત્ર ગ્રંથો અને ટિપ્પણી વાંચો અને સાંભળો.",
+    "en": "Read and listen to sacred scriptures & Tippani on this app."
+  },
+  "share_chapter_prefix": {
+    "hi": "पढ़ें और सुनें",
+    "gu": "વાંચો અને સાંભળો",
+    "en": "Read & Listen on"
+  },
+  "rate_app_button": {
+    "hi": "ऐप को रेट करें",
+    "gu": "એપને રેટ કરો",
+    "en": "Rate App"
+  },
+  "rate_prompt_title": {
+    "hi": "क्या आपको यह ऐप पसंद आ रहा है?",
+    "gu": "શું તમને આ એપ પસંદ આવી રહી છે?",
+    "en": "Enjoying the App?"
+  },
+  "rate_prompt_message": {
+    "hi": "यदि आपको यह ऐप उपयोगी लगा हो, तो स्टोर पर एक छोटी सी रेटिंग अन्य लोगों को इसे खोजने में मदद करती है।",
+    "gu": "જો તમને આ એપ ઉપયોગી લાગી હોય, તો સ્ટોર પર એક નાનું રેટિંગ અન્ય લોકોને તેને શોધવામાં મદદ કરે છે.",
+    "en": "If you find this app helpful, a quick rating on the store helps more people discover it."
+  },
+  "rate_now_button": {
+    "hi": "अभी रेट करें",
+    "gu": "હવે રેટ કરો",
+    "en": "Rate Now"
+  },
+  "rate_later_button": {
+    "hi": "अभी नहीं",
+    "gu": "અત્યારે નહીં",
+    "en": "Not Now"
   }
 }
