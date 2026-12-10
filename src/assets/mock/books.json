@@ -1,7 +1,26 @@
 [
   {
-    "id": "book_shodash_granth",
+    "id": "book_nitya_stotra",
     "order": 1,
+    "isVisible": false,
+    "coverImageUrl": "images/nitya_stotra.jpg",
+    "title": {
+      "hi": "नित्य स्तोत्र",
+      "gu": "નિત્ય સ્તોત્ર",
+      "en": "Nitya Stotra"
+    },
+    "subtitle": {
+      "hi": "पुष्टिमार्गीय नित्यनियम स्तोत्र, पद, आरती एवं सार्थ कवच पाठ",
+      "gu": "પુષ્ટિમાર્ગીય નિત્યનિયમ સ્તોત્ર, પદ, આરતી તેમજ સાર્થ કવચ પાઠ",
+      "en": "Daily Pushtimargiya Stotras, Pads, Aarti & Kavachas with Meaning"
+    },
+    "chapterCount": 31,
+    "chaptersUrl": "mock/books/book_nitya_stotra.json",
+    "chapters": []
+  },
+  {
+    "id": "book_shodash_granth",
+    "order": 2,
     "isVisible": true,
     "coverImageUrl": "images/shodash_granth.jpg",
     "title": {
@@ -20,7 +39,7 @@
   },
   {
     "id": "book_84_varta",
-    "order": 2,
+    "order": 3,
     "isVisible": true,
     "coverImageUrl": "images/84_varta.jpg",
     "title": {
@@ -39,7 +58,7 @@
   },
   {
     "id": "book_252_varta",
-    "order": 3,
+    "order": 4,
     "isVisible": true,
     "coverImageUrl": "images/252_varta.jpg",
     "title": {
@@ -58,7 +77,7 @@
   },
   {
     "id": "book_shiksha_patra",
-    "order": 4,
+    "order": 5,
     "isVisible": true,
     "coverImageUrl": "images/shiksha_patra.jpg",
     "title": {
