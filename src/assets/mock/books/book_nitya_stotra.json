@@ -1,0 +1,653 @@
+[
+  {
+    "id": "ch_ns_pratah_samaye",
+    "order": 1,
+    "isVisible": true,
+    "title": {
+      "hi": "प्रातः समये उठि करिये",
+      "gu": "પ્રાતઃ સમયે ઉઠિ કરિયે",
+      "en": "Pratah Samaye Uthi Kariye"
+    },
+    "subtitle": {
+      "hi": "श्री परमानंददासजी का प्रातः स्मरण पद",
+      "gu": "શ્રી પરમાનંદદાસજીનું પ્રાતઃ સ્મરણ પદ",
+      "en": "Morning Awakening Pad by Shri Parmananddasji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_pratah_samaye.json"
+  },
+  {
+    "id": "ch_ns_jay_jay_shri_vallabh",
+    "order": 2,
+    "isVisible": true,
+    "title": {
+      "hi": "जय जय श्रीवल्लभ प्रभु",
+      "gu": "જય જય શ્રીવલ્લભ પ્રભુ",
+      "en": "Jay Jay Shri Vallabh Prabhu"
+    },
+    "subtitle": {
+      "hi": "श्री वल्लभ एवं श्री विट्ठलेश वंदना पद",
+      "gu": "શ્રી વલ્લભ અને શ્રી વિઠ્ઠલેશ વંદના પદ",
+      "en": "Devotional Pad in Praise of Shri Vallabh & Shri Vitthalesh"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_jay_jay_shri_vallabh.json"
+  },
+  {
+    "id": "ch_ns_prat_same_vallabh_sut",
+    "order": 3,
+    "isVisible": true,
+    "title": {
+      "hi": "प्रात समे श्रीवल्लभ सुत को",
+      "gu": "પ્રાત સમે શ્રીવલ્લભ સુત કો",
+      "en": "Prat Same Shri Vallabh Sut Ko"
+    },
+    "subtitle": {
+      "hi": "श्री नंददासजी का प्रातः स्मरण पद",
+      "gu": "શ્રી નંદદાસજીનું પ્રાતઃ સ્મરણ પદ",
+      "en": "Morning Remembrance Pad by Shri Nanddasji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_prat_same_vallabh_sut.json"
+  },
+  {
+    "id": "ch_ns_yamunaji_tiharo_daras",
+    "order": 4,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीयमुनाजी तिहारो दरस मोहि भावे",
+      "gu": "શ્રીયમુનાજી તિહારો દરસ મોહિ ભાવે",
+      "en": "Shri Yamunaji Tiharo Daras Mohi Bhave"
+    },
+    "subtitle": {
+      "hi": "श्री सूरदासजी का श्री यमुनाजी दर्शन पद",
+      "gu": "શ્રી સૂરદાસજીનું શ્રી યમુનાજી દર્શન પદ",
+      "en": "Pad in Praise of Shri Yamunaji by Shri Surdasji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_yamunaji_tiharo_daras.json"
+  },
+  {
+    "id": "ch_ns_tiharo_daras_hon_paun",
+    "order": 5,
+    "isVisible": true,
+    "title": {
+      "hi": "तिहारो दरस हों पाऊँ, श्रीयमुनाजी",
+      "gu": "તિહારો દરસ હોં પાઉં, શ્રીયમુનાજી",
+      "en": "Tiharo Daras Hon Paun, Shri Yamunaji"
+    },
+    "subtitle": {
+      "hi": "श्री यमुनाजी एवं व्रज रज वंदना पद",
+      "gu": "શ્રી યમુનાજી અને વ્રજ રજ વંદના પદ",
+      "en": "Prayer for Darshan of Shri Yamunaji & Vraj"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_tiharo_daras_hon_paun.json"
+  },
+  {
+    "id": "ch_ns_giriraj_dharyashtakam",
+    "order": 6,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीगिरिराज धार्यष्टकम्",
+      "gu": "શ્રીગિરિરાજ ધાર્યષ્ટકમ્",
+      "en": "Shri Giriraj Dharyashtakam"
+    },
+    "subtitle": {
+      "hi": "श्रीमद् वल्लभाचार्य विरचित श्री गिरिराजधारी स्तुति",
+      "gu": "શ્રીમદ્ વલ્લભાચાર્ય વિરચિત શ્રી ગિરિરાજધારી સ્તુતિ",
+      "en": "Eight Verses in Praise of Shri Girirajdhari by Shri Vallabhacharya"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_giriraj_dharyashtakam.json"
+  },
+  {
+    "id": "ch_ns_nandakumarashtakam",
+    "order": 7,
+    "isVisible": true,
+    "title": {
+      "hi": "श्री नंदकुमाराष्टकम्",
+      "gu": "શ્રી નંદકુમારાષ્ટકમ્",
+      "en": "Shri Nandakumarashtakam"
+    },
+    "subtitle": {
+      "hi": "श्रीमद् वल्लभाचार्य विरचित श्री नंदकुमार स्तुति",
+      "gu": "શ્રીમદ્ વલ્લભાચાર્ય વિરચિત શ્રી નંદકુમાર સ્તુતિ",
+      "en": "Eight Verses on Shri Nandakumar by Shri Vallabhacharya"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_nandakumarashtakam.json"
+  },
+  {
+    "id": "ch_ns_madhurashtakam",
+    "order": 8,
+    "isVisible": true,
+    "title": {
+      "hi": "श्री मधुराष्टकम्",
+      "gu": "શ્રી મધુરાષ્ટકમ્",
+      "en": "Shri Madhurashtakam"
+    },
+    "subtitle": {
+      "hi": "श्रीमद् वल्लभाचार्य विरचित मधुर स्वरूप वर्णन",
+      "gu": "શ્રીમદ્ વલ્લભાચાર્ય વિરચિત મધુર સ્વરૂપ વર્ણન",
+      "en": "Eight Verses on the Sweetness of Shri Krishna by Shri Vallabhacharya"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_madhurashtakam.json"
+  },
+  {
+    "id": "ch_ns_gokulashtakam",
+    "order": 9,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीगोकुलाष्टकम्",
+      "gu": "શ્રીગોકુલાષ્ટકમ્",
+      "en": "Shri Gokulashtakam"
+    },
+    "subtitle": {
+      "hi": "श्री विट्ठलेश्वर विरचित श्री गोकुलेश स्तुति",
+      "gu": "શ્રી વિઠ્ઠલેશ્વર વિરચિત શ્રી ગોકુલેશ સ્તુતિ",
+      "en": "Eight Verses on Shri Gokulesh by Shri Vitthaleshwar"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_gokulashtakam.json"
+  },
+  {
+    "id": "ch_ns_brahmasambandh_bhavarth",
+    "order": 10,
+    "isVisible": true,
+    "title": {
+      "hi": "ब्रह्मसंबंध का भावार्थ",
+      "gu": "બ્રહ્મસંબંધનો ભાવાર્થ",
+      "en": "Brahmasambandh No Bhavarth"
+    },
+    "subtitle": {
+      "hi": "श्री गद्य मंत्र एवं समर्पण का भावार्थ",
+      "gu": "શ્રી ગદ્ય મંત્ર અને સમર્પણનો ભાવાર્થ",
+      "en": "Meaning & Essence of the Brahmasambandha Mantra"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_brahmasambandh_bhavarth.json"
+  },
+  {
+    "id": "ch_ns_yamunaji_stuti",
+    "order": 11,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीयमुनाजी की स्तुति",
+      "gu": "શ્રીયમુનાજીની સ્તુતિ",
+      "en": "Shri Yamunajini Stuti"
+    },
+    "subtitle": {
+      "hi": "श्री यमुनाष्टकम् पर आधारित भावात्मक स्तुति",
+      "gu": "શ્રી યમુનાષ્ટકમ્ આધારિત ભાવાત્મક સ્તુતિ",
+      "en": "Devotional Stuti of Shri Yamunaji Based on Yamunashtakam"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_yamunaji_stuti.json"
+  },
+  {
+    "id": "ch_ns_govardhannathji_pragatya_dhol",
+    "order": 12,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीगोवर्धननाथजी के प्रागट्य का धोल",
+      "gu": "શ્રીગોવર્ધનનાથજીના પ્રાગટ્યનું ધોળ",
+      "en": "Shri Govardhannathjina Pragatyanu Dhol"
+    },
+    "subtitle": {
+      "hi": "श्रीनाथजी के प्रागट्य का पावन चरित्र धोल",
+      "gu": "શ્રીનાથજીના પ્રાગટ્યનું પાવન ચરિત્ર ધોળ",
+      "en": "Sacred Dhol Narrating the Manifestation of Shri Govardhannathji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_govardhannathji_pragatya_dhol.json"
+  },
+  {
+    "id": "ch_ns_damodardas_harsani",
+    "order": 13,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीदामोदरदास हरसानी अति हरखे",
+      "gu": "શ્રીદામોદરદાસ હરસાની અતિ હરખે",
+      "en": "Shri Damodardas Harsani Ati Harkhe"
+    },
+    "subtitle": {
+      "hi": "परम भगवदीय श्री दामोदरदास हरसानीजी का पद",
+      "gu": "પરમ ભગવદીય શ્રી દામોદરદાસ હરસાનીજીનું પદ",
+      "en": "Devotional Pad on Param Bhagavadiya Shri Damodardas Harsani"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_damodardas_harsani.json"
+  },
+  {
+    "id": "ch_ns_aa_nain_bharine",
+    "order": 14,
+    "isVisible": true,
+    "title": {
+      "hi": "आ नैन भरीने निरखो सजनी",
+      "gu": "આ નૈન ભરીને નિરખો સજની",
+      "en": "Aa Nain Bharine Nirkho Sajani"
+    },
+    "subtitle": {
+      "hi": "श्री वल्लभ प्रभु के दर्शन का भावपूर्ण पद",
+      "gu": "શ્રી વલ્લભ પ્રભુના દર્શનનું ભાવપૂર્ણ પદ",
+      "en": "Devotional Pad Beholding Shri Vallabh Prabhu"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_aa_nain_bharine.json"
+  },
+  {
+    "id": "ch_ns_ati_re_anand_bharya",
+    "order": 15,
+    "isVisible": true,
+    "title": {
+      "hi": "अति रे आनंद भर्या आवो",
+      "gu": "અતિ રે આનંદ ભર્યા આવો",
+      "en": "Ati Re Anand Bharya Aavo"
+    },
+    "subtitle": {
+      "hi": "श्री श्यामसुंदर के स्नेह एवं दर्शन का पद",
+      "gu": "શ્રી શ્યામસુંદરના સ્નેહ અને દર્શનનું પદ",
+      "en": "Joyful Devotional Pad of Love for Shri Shyamsundar"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_ati_re_anand_bharya.json"
+  },
+  {
+    "id": "ch_ns_maharaniji_pan_karne",
+    "order": 16,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीमहाराणीजी के पान करने तूँ",
+      "gu": "શ્રીમહારાણીજીના પાન કરને તું",
+      "en": "Shri Maharanijina Pan Karne Tun"
+    },
+    "subtitle": {
+      "hi": "श्री यमुना महारानीजी के माहात्म्य का पद",
+      "gu": "શ્રી યમુના મહારાણીજીના માહાત્મ્યનું પદ",
+      "en": "Pad Glorifying Shri Yamuna Maharaniji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_maharaniji_pan_karne.json"
+  },
+  {
+    "id": "ch_ns_o_shrinathji_aavjo",
+    "order": 17,
+    "isVisible": true,
+    "title": {
+      "hi": "ओ श्रीनाथजी आवजो तमे",
+      "gu": "ઓ શ્રીનાથજી આવજો તમે",
+      "en": "O Shrinathji Aavjo Tame"
+    },
+    "subtitle": {
+      "hi": "दास विट्ठलेश की श्रीनाथजी से विनती पद",
+      "gu": "દાસ વિઠ્ઠલેશની શ્રીનાથજીને વિનંતી પદ",
+      "en": "Humble Prayer Pad to Shri Nathji by Das Vitthalesh"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_o_shrinathji_aavjo.json"
+  },
+  {
+    "id": "ch_ns_mara_ghatma_birajta",
+    "order": 18,
+    "isVisible": true,
+    "title": {
+      "hi": "मारा घटमां बिराजता श्रीनाथजी",
+      "gu": "મારા ઘટમાં બિરાજતા શ્રીનાથજી",
+      "en": "Mara Ghatma Birajta Shrinathji"
+    },
+    "subtitle": {
+      "hi": "श्रीनाथजी, यमुनाजी और श्रीमहाप्रभुजी का प्रसिद्ध भजन",
+      "gu": "શ્રીનાથજી, યમુનાજી અને શ્રીમહાપ્રભુજીનું પ્રસિદ્ધ ભજન",
+      "en": "Beloved Bhajan of Shrinathji Dwelling Within the Heart"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_mara_ghatma_birajta.json"
+  },
+  {
+    "id": "ch_ns_ami_bhareli_najarun",
+    "order": 19,
+    "isVisible": true,
+    "title": {
+      "hi": "अमी भरेली नजरुं राखो",
+      "gu": "અમી ભરેલી નજરું રાખો",
+      "en": "Ami Bhareli Najarun Rakho"
+    },
+    "subtitle": {
+      "hi": "मेवाड़ के श्रीनाथजी की कृपा प्रार्थना",
+      "gu": "મેવાડના શ્રીનાથજીની કૃપા પ્રાર્થના",
+      "en": "Prayer for the Merciful Glance of Mewad's Shrinathji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_ami_bhareli_najarun.json"
+  },
+  {
+    "id": "ch_ns_vrindavanna_chandra",
+    "order": 20,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीवृंदावन के चंद्र श्रीविट्ठलनाथजी",
+      "gu": "શ્રીવૃંદાવનના ચંદ્ર શ્રીવિઠ્ઠલનાથજી",
+      "en": "Shri Vrindavanna Chandra Shri Vitthalnathji"
+    },
+    "subtitle": {
+      "hi": "श्री विट्ठलनाथजी और श्री वृंदावन शोभा पद",
+      "gu": "શ્રી વિઠ્ઠલનાથજી અને શ્રી વૃંદાવન શોભા પદ",
+      "en": "Pad Praising Shri Vitthalnathji & Shri Vrindavan"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_vrindavanna_chandra.json"
+  },
+  {
+    "id": "ch_ns_mara_vhala_re_giriraj",
+    "order": 21,
+    "isVisible": true,
+    "title": {
+      "hi": "मारा व्हाला रे गिरिराज",
+      "gu": "મારા વ્હાલા રે ગિરિરાજ",
+      "en": "Mara Vhala Re Giriraj"
+    },
+    "subtitle": {
+      "hi": "श्री गिरिराजजी की परिक्रमा एवं स्तुति धोल",
+      "gu": "શ્રી ગિરિરાજજીની પરિક્રમા અને સ્તુતિ ધોળ",
+      "en": "Devotional Pad in Reverence to Beloved Shri Girirajji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_mara_vhala_re_giriraj.json"
+  },
+  {
+    "id": "ch_ns_mane_game_re_shrinathji",
+    "order": 22,
+    "isVisible": true,
+    "title": {
+      "hi": "मने गमे रे श्रीनाथजी के धाममां",
+      "gu": "મને ગમે રે શ્રીનાથજીના ધામમાં",
+      "en": "Mane Game Re Shrinathjina Dhamma"
+    },
+    "subtitle": {
+      "hi": "श्रीनाथजी के अष्टयाम दर्शन का भावपूर्ण पद",
+      "gu": "શ્રીનાથજીના અષ્ટયામ દર્શનનું ભાવપૂર્ણ પદ",
+      "en": "Pad Describing the Eight Daily Darshans of Shrinathji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_mane_game_re_shrinathji.json"
+  },
+  {
+    "id": "ch_ns_jay_jay_yamuna_ma_aarti",
+    "order": 23,
+    "isVisible": true,
+    "title": {
+      "hi": "जय जय श्रीयमुना मा (आरती)",
+      "gu": "જય જય શ્રીયમુના મા (આરતી)",
+      "en": "Jay Jay Shri Yamuna Ma (Aarti)"
+    },
+    "subtitle": {
+      "hi": "श्री यमुना महारानीजी की पावन आरती",
+      "gu": "શ્રી યમુના મહારાણીજીની પાવન આરતી",
+      "en": "Sacred Aarti of Shri Yamuna Maharaniji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_jay_jay_yamuna_ma_aarti.json"
+  },
+  {
+    "id": "ch_ns_sudarshan_kavacham",
+    "order": 24,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीसुदर्शन कवचम्",
+      "gu": "શ્રીસુદર્શન કવચમ્",
+      "en": "Shri Sudarshan Kavacham"
+    },
+    "subtitle": {
+      "hi": "श्रीवल्लभाचार्य निरूपित रक्षा कवच (सार्थ भावार्थ सहित)",
+      "gu": "શ્રીવલ્લભાચાર્ય નિરૂપિત રક્ષા કવચ (સાર્થ ભાવાર્થ સહિત)",
+      "en": "Protective Kavacham Revealed by Shri Vallabhacharya (with Meaning)"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_sudarshan_kavacham.json"
+  },
+  {
+    "id": "ch_ns_narayan_kavacham",
+    "order": 25,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीनारायण कवचम्",
+      "gu": "શ્રીનારાયણ કવચમ્",
+      "en": "Shri Narayan Kavacham"
+    },
+    "subtitle": {
+      "hi": "श्रीमद्भागवत स्कंध ६ अध्याय ८ (सार्थ भावार्थ सहित)",
+      "gu": "શ્રીમદ્ ભાગવત સ્કંધ ૬ અધ્યાય ૮ (સાર્થ ભાવાર્થ સહિત)",
+      "en": "Shrimad Bhagavatam Canto 6 Chapter 8 (with Meaning)"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_narayan_kavacham.json"
+  },
+  {
+    "id": "ch_ns_yamuna_kavacham",
+    "order": 26,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीयमुना कवचम्",
+      "gu": "શ્રીયમુના કવચમ્",
+      "en": "Shri Yamuna Kavacham"
+    },
+    "subtitle": {
+      "hi": "गर्गसंहिता माधुर्यखंड अध्याय १६ (सार्थ भावार्थ सहित)",
+      "gu": "ગર્ગસંહિતા માધુર્યખંડ અધ્યાય ૧૬ (સાર્થ ભાવાર્થ સહિત)",
+      "en": "Garga Samhita Madhurya Khanda Chapter 16 (with Meaning)"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_yamuna_kavacham.json"
+  },
+  {
+    "id": "ch_ns_ratre_suti_vakhate_pad",
+    "order": 27,
+    "isVisible": true,
+    "title": {
+      "hi": "रात्रे सूति वखते बोलवानुं पद",
+      "gu": "રાત્રે સૂતિ વખતે બોલવાનું પદ",
+      "en": "Ratre Suti Vakhate Bolvanu Pad"
+    },
+    "subtitle": {
+      "hi": "रात्रि शयन पूर्व स्मरण एवं जयघोष पद",
+      "gu": "રાત્રિ શયન પૂર્વે સ્મરણ અને જયઘોષ પદ",
+      "en": "Nighttime Remembrance & Jayghosh Pad Before Sleep"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_ratre_suti_vakhate_pad.json"
+  },
+  {
+    "id": "ch_ns_govardhanki_rahiye_tarheti",
+    "order": 28,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीगोवर्धनकी रहीए तरहेटी",
+      "gu": "શ્રીગોવર્ધનકી રહીએ તરહેટી",
+      "en": "Shri Govardhanki Rahiye Tarheti"
+    },
+    "subtitle": {
+      "hi": "श्री रसिक प्रीतमजी का श्री गोवर्धन वास पद",
+      "gu": "શ્રી રસિક પ્રીતમજીનું શ્રી ગોવર્ધન વાસ પદ",
+      "en": "Pad Yearning to Dwell at the Foothills of Shri Govardhan"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_govardhanki_rahiye_tarheti.json"
+  },
+  {
+    "id": "ch_ns_vallabh_prabhu_sharan",
+    "order": 29,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीवल्लभ प्रभु के शरण न आयो",
+      "gu": "શ્રીવલ્લભ પ્રભુ કે શરણ ન આયો",
+      "en": "Shri Vallabh Prabhu Ke Sharan Na Aayo"
+    },
+    "subtitle": {
+      "hi": "श्री सूरदासजी का श्रीवल्लभ शरण पद",
+      "gu": "શ્રી સૂરદાસજીનું શ્રીવલ્લભ શરણ પદ",
+      "en": "Surdasji's Pad on Taking Refuge in Shri Vallabh Prabhu"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_vallabh_prabhu_sharan.json"
+  },
+  {
+    "id": "ch_ns_vallabh_hi_ko_bhari_bharoso",
+    "order": 30,
+    "isVisible": true,
+    "title": {
+      "hi": "श्रीवल्लभ ही को भारी भरोंसो",
+      "gu": "શ્રીવલ્લભ હી કો ભારી ભરોંસો",
+      "en": "Shri Vallabh Hi Ko Bhari Bharoso"
+    },
+    "subtitle": {
+      "hi": "श्री पुरुषोत्तमजी का श्रीवल्लभ आश्रय पद",
+      "gu": "શ્રી પુરુષોત્તમજીનું શ્રીવલ્લભ આશ્રય પદ",
+      "en": "Pad of Unwavering Faith in Shri Vallabh by Shri Purushottamji"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_vallabh_hi_ko_bhari_bharoso.json"
+  },
+  {
+    "id": "ch_ns_dradh_in_charanan",
+    "order": 31,
+    "isVisible": true,
+    "title": {
+      "hi": "दृढ़ ईन चरणन केरो भरोंसो",
+      "gu": "દૃઢ ઈન ચરણન કેરો ભરોંસો",
+      "en": "Dradh In Charanan Kero Bharoso"
+    },
+    "subtitle": {
+      "hi": "श्री सूरदासजी का अनन्य आश्रय पद",
+      "gu": "શ્રી સૂરદાસજીનું અનન્ય આશ્રય પદ",
+      "en": "Surdasji's Renowned Pad of Steadfast Refuge in Shri Vallabh's Lotus Feet"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_nitya_stotra/ch_ns_dradh_in_charanan.json"
+  }
+]
