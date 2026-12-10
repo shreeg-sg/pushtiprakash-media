@@ -15,8 +15,8 @@
     "hour": 7,
     "minute": 30,
     "repeatsDaily": true,
-    "targetBookId": "book_shodash_granth",
-    "targetChapterId": "ch_sg_mangalacharanam"
+    "targetBookId": "book_nitya_stotra",
+    "targetChapterId": "ch_ns_mangalacharanam"
   },
   {
     "id": 102,
@@ -51,8 +51,8 @@
     "hour": 13,
     "minute": 30,
     "repeatsDaily": true,
-    "targetBookId": "book_shodash_granth",
-    "targetChapterId": "ch_sg_sarvottam_stotra"
+    "targetBookId": "book_nitya_stotra",
+    "targetChapterId": "ch_ns_sarvottam_stotra"
   },
   {
     "id": 201,

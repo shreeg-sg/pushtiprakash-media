@@ -2,7 +2,7 @@
   {
     "id": "book_nitya_stotra",
     "order": 1,
-    "isVisible": false,
+    "isVisible": true,
     "coverImageUrl": "images/nitya_stotra.jpg",
     "title": {
       "hi": "नित्य स्तोत्र",
@@ -14,7 +14,7 @@
       "gu": "પુષ્ટિમાર્ગીય નિત્યનિયમ સ્તોત્ર, પદ, આરતી તેમજ સાર્થ કવચ પાઠ",
       "en": "Daily Pushtimargiya Stotras, Pads, Aarti & Kavachas with Meaning"
     },
-    "chapterCount": 31,
+    "chapterCount": 33,
     "chaptersUrl": "mock/books/book_nitya_stotra.json",
     "chapters": []
   },
@@ -33,7 +33,7 @@
       "gu": "મહાપ્રભુ શ્રી વલ્લભાચાર્ય રચિત ૧૬ મૌલિક ગ્રંથો",
       "en": "16 Foundational Treatises by Shri Vallabhacharya"
     },
-    "chapterCount": 18,
+    "chapterCount": 16,
     "chaptersUrl": "mock/books/book_shodash_granth.json",
     "chapters": []
   },
