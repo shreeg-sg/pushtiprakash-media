@@ -24,10 +24,10 @@
     "gu": "પુસ્તકાલય",
     "en": "Library"
   },
-  "nav_bookmarks": {
-    "hi": "बुकमार्क",
-    "gu": "બુકમાર્ક્સ",
-    "en": "Bookmarks"
+  "nav_favorites": {
+    "hi": "पसंदीदा",
+    "gu": "મનપસંદ",
+    "en": "Favourites"
   },
   "nav_tippani": {
     "hi": "टिप्पनी",
@@ -164,20 +164,45 @@
     "gu": "પંક્તિ",
     "en": "Line"
   },
-  "bookmark_added": {
-    "hi": "बुकमार्क में जोड़ा गया",
-    "gu": "બુકમાર્ક્સમાં ઉમેર્યું",
-    "en": "Added to Bookmarks"
+  "favorite_added": {
+    "hi": "पसंदीदा में जोड़ा गया",
+    "gu": "મનપસંદમાં ઉમેર્યું",
+    "en": "Added to Favourites"
   },
-  "bookmark_removed": {
-    "hi": "बुकमार्क से हटाया गया",
-    "gu": "બુકમાર્ક્સમાંથી દૂર કર્યું",
-    "en": "Removed from Bookmarks"
+  "favorite_removed": {
+    "hi": "पसंदीदा से हटाया गया",
+    "gu": "મનપસંદમાંથી દૂર કર્યું",
+    "en": "Removed from Favourites"
   },
-  "empty_bookmarks": {
-    "hi": "अभी तक कोई अध्याय बुकमार्क नहीं किया गया है।",
-    "gu": "હજુ સુધી કોઈ પ્રકરણ બુકમાર્ક કરેલ નથી.",
-    "en": "No chapters bookmarked yet."
+  "empty_favorites": {
+    "hi": "अभी तक कोई अध्याय पसंदीदा में नहीं जोड़ा गया है।",
+    "gu": "હજુ સુધી કોઈ પ્રકરણ મનપસંદમાં ઉમેરેલ નથી.",
+    "en": "No favourite chapters yet."
+  },
+  "empty_favorites_hint": {
+    "hi": "किसी भी अध्याय पर दिल (♥) आइकन टैप करके अपनी सूची बनाएं।",
+    "gu": "કોઈપણ પ્રકરણ પર હૃદય (♥) આઇકન ટૅપ કરીને તમારી યાદી બનાવો.",
+    "en": "Tap the heart icon on any chapter to build your personal list."
+  },
+  "play_favorites": {
+    "hi": "पसंदीदा चलाएं",
+    "gu": "મનપસંદ ચલાવો",
+    "en": "Play Favourites"
+  },
+  "favorites_playlist_mode": {
+    "hi": "पसंदीदा सूची",
+    "gu": "મનપસંદ યાદી",
+    "en": "Favourites"
+  },
+  "continue_reading": {
+    "hi": "पढ़ना जारी रखें",
+    "gu": "વાંચવાનું ચાલુ રાખો",
+    "en": "Continue Reading"
+  },
+  "last_read_badge": {
+    "hi": "अंतिम पढ़ा",
+    "gu": "છેલ્લે વાંચેલ",
+    "en": "Last Read"
   },
   "settings_title": {
     "hi": "सेटिंग्स",
@@ -505,9 +530,9 @@
     "en": "Delete Account"
   },
   "delete_account_confirm_message": {
-    "hi": "इससे इस डिवाइस से आपका खाता विवरण और स्थानीय बुकमार्क स्थायी रूप से हट जाएंगे।",
-    "gu": "આનાથી આ ઉપકરણમાંથી તમારી ખાતાની વિગતો અને સ્થાનિક બુકમાર્ક્સ કાયમી ધોરણે દૂર થઈ જશે.",
-    "en": "This will permanently remove your account details and local bookmarks from this device."
+    "hi": "इससे इस डिवाइस से आपके खाते का विवरण और पसंदीदा सूची स्थायी रूप से हट जाएगी।",
+    "gu": "આનાથી આ ઉપકરણમાંથી તમારા ખાતાની વિગતો અને મનપસંદ યાદી કાયમ માટે દૂર થઈ જશે.",
+    "en": "This will permanently remove your account details and local favourites from this device."
   },
   "delete_account_code_prompt": {
     "hi": "पुष्टि करने के लिए नीचे {code} दर्ज करें।",

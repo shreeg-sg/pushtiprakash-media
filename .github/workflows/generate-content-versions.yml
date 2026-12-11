@@ -1,0 +1,54 @@
+name: Generate Content Versions Manifest
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'src/assets/mock/**'
+      - '!src/assets/mock/content_versions.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-versions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout media repo
+        uses: actions/checkout@v4
+
+      - name: Generate content_versions.json from git blob hashes
+        run: |
+          python3 - << 'PY'
+          import json, os, subprocess
+
+          base_dir = "src/assets/mock"
+          versions = {}
+          for root, _, files in os.walk(base_dir):
+              for fn in sorted(files):
+                  if not fn.endswith(".json") or fn == "content_versions.json":
+                      continue
+                  full_path = os.path.join(root, fn)
+                  rel_path = os.path.relpath(full_path, base_dir).replace("\\", "/")
+                  blob_hash = subprocess.check_output(
+                      ["git", "hash-object", full_path], text=True
+                  ).strip()[:12]
+                  versions[rel_path] = blob_hash
+
+          out_path = os.path.join(base_dir, "content_versions.json")
+          with open(out_path, "w", encoding="utf-8") as f:
+              json.dump(dict(sorted(versions.items())), f, indent=2)
+              f.write("\n")
+          print(f"Generated {out_path} with {len(versions)} entries")
+          PY
+
+      - name: Commit content_versions.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/assets/mock/content_versions.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update content_versions.json [skip ci]"
+            git push
+          fi
