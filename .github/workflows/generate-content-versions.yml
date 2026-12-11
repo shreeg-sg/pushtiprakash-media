@@ -1,11 +1,6 @@
 name: Generate Content Versions Manifest
 
 on:
-  push:
-    branches: [ main ]
-    paths:
-      - 'src/assets/mock/**'
-      - '!src/assets/mock/content_versions.json'
   workflow_dispatch:
 
 permissions:
