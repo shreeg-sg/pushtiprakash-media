@@ -94,5 +94,20 @@
       "gu": "<b>નવી ઑડિઓ ફાઇલો ઉમેરી:</b> ષોડશ ગ્રંથ પઠન ઑડિઓ હવે ઉપલબ્ધ છે.",
       "en": "<b>New Audio Files Added:</b> Shodash Granth recitation audios available now."
     }
-  }
+  },
+{
+    "id": "banner_app_down",
+    "order": 5,
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-15",
+    "isNew": true,
+    "isEnabled": true,
+    "targetBookId": "",
+    "targetChapterId": "",
+    "actionLabel": {},
+    "message": {
+      "hi": "पुष्टिप्रकाश की सुविधाएँ दि. 15-12-2026 को शाम 7:30 बजे से रात 9:00 बजे के बीच उपलब्ध नहीं होंगी।",
+      "gu": "પુષ્ટિપ્રકાશની સુવિધાઓ તા. 15-12-2026 ના રોજ સાંજે 7:30 થી રાત્રે 9:00 વાગ્યા દરમિયાન ઉપલબ્ધ રહેશે નહીં.",
+      "en": "PushtiPrakash services will be unavailable on 15-12-2026 from 7:30 PM to 9:00 PM."
+  },
 ]
