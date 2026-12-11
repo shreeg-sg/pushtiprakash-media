@@ -603,5 +603,15 @@
     "hi": "अभी नहीं",
     "gu": "અત્યારે નહીં",
     "en": "Not Now"
+  },
+  "play_scope_chapter": {
+    "hi": "केवल अध्याय",
+    "gu": "ફક્ત અધ્યાય",
+    "en": "This Chapter"
+  },
+  "play_scope_book": {
+    "hi": "पूरी पुस्तक",
+    "gu": "સંપૂર્ણ પુસ્તક",
+    "en": "Full Book"
   }
 }
