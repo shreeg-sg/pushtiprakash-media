@@ -320,9 +320,9 @@
     "en": "Select your state"
   },
   "login_unique_id_label": {
-    "hi": "रोल नंबर / यूनिक आईडी",
-    "gu": "રોલ નંબર / યુનિક આઈડી",
-    "en": "Roll Number / Unique ID"
+    "hi": "यूनिक आईडी",
+    "gu": "યુનિક આઈડી",
+    "en": "Unique ID"
   },
   "login_unique_id_placeholder": {
     "hi": "यूनिक आईडी दर्ज करें",
@@ -330,9 +330,9 @@
     "en": "Enter Unique ID"
   },
   "login_submit_button": {
-    "hi": "लॉगिन करें और आगे बढ़ें",
-    "gu": "લોગિન કરો અને આગળ વધો",
-    "en": "Login & Continue"
+    "hi": "आगे बढ़ें",
+    "gu": "આગળ વધો",
+    "en": "Continue"
   },
   "login_other_device_title": {
     "hi": "सक्रिय सत्र मिला",
