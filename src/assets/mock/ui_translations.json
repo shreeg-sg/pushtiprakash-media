@@ -309,6 +309,31 @@
     "gu": "6 થી 15 અંકનો મોબાઇલ નંબર",
     "en": "6 to 15 digit mobile number"
   },
+  "login_privacy_note": {
+    "hi": "आपकी जानकारी ऐप को बेहतर बनाने के लिए है और कभी साझा नहीं की जाती।",
+    "gu": "તમારી માહિતી એપને વધુ સારી બનાવવા માટે છે અને ક્યારેય શેર કરવામાં આવતી નથી.",
+    "en": "Your details help us improve the app and are never shared."
+  },
+  "login_mobile_optional_note": {
+    "hi": "मोबाइल नंबर वैकल्पिक है।",
+    "gu": "મોબાઇલ નંબર વૈકલ્પિક છે.",
+    "en": "Mobile number is optional."
+  },
+  "login_privacy_agree_prefix": {
+    "hi": "आगे बढ़कर, आप हमारी",
+    "gu": "આગળ વધીને, તમે અમારી",
+    "en": "By continuing, you agree to our"
+  },
+  "login_privacy_policy_link": {
+    "hi": "गोपनीयता नीति",
+    "gu": "ગોપનીયતા નીતિ",
+    "en": "Privacy Policy"
+  },
+  "login_privacy_agree_suffix": {
+    "hi": "से सहमत होते हैं।",
+    "gu": "સાથે સંમત થાઓ છો.",
+    "en": "."
+  },
   "login_state_label": {
     "hi": "राज्य",
     "gu": "રાજ્ય",
