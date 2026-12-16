@@ -12,7 +12,7 @@
       "gu": "મંગલાચરણ નો પાઠ અને શ્રવણ કરવાનો સમય.",
       "en": "Start your morning with Mangalacharanm."
     },
-    "hour": 7,
+    "hour": 8,
     "minute": 30,
     "repeatsDaily": true,
     "targetBookId": "book_nitya_stotra",
@@ -31,7 +31,7 @@
       "gu": "આજનું પ્રકરણ વાંચવાનું ભૂલશો નહીં.",
       "en": "Take 5 minutes for your evening chapter reading."
     },
-    "hour": 19,
+    "hour": 21,
     "minute": 30,
     "repeatsDaily": true
   },
@@ -49,7 +49,7 @@
       "en": "Take a quiet moment to rest and listen to a sacred recitation on PushtiPrakash."
     },
     "hour": 13,
-    "minute": 30,
+    "minute": 45,
     "repeatsDaily": true,
     "targetBookId": "book_nitya_stotra",
     "targetChapterId": "ch_ns_sarvottam_stotra"
