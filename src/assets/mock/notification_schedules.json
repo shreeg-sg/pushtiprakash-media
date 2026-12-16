@@ -344,5 +344,40 @@
     "date": "2027-04-02",
     "hour": 8,
     "minute": 0
+  },
+{
+    "id": 3017,
+    "isEnabled": true,
+    "title": {
+      "hi": "कल गुसाईंजी का उत्सव एवं जलेबी उत्सव है।",
+      "gu": "આવતીકાલે ગુસાઇજીનો ઉત્સવ અને જલેબીનો ઉત્સવ છે.",
+      "en": "Tomorrow is Gusainji Utsav and Jalebi Utsav."
+    },
+    "body": {
+      "hi": "कल श्री गुसाईंजी का पावन उत्सव एवं जलेबी उत्सव है। भक्तिभाव से उत्सव की तैयारी करें।",
+      "gu": "આવતીકાલે શ્રી ગુસાઇજીનો પાવન ઉત્સવ અને જલેબીનો ઉત્સવ છે. ભક્તિભાવથી ઉત્સવની તૈયારી કરો.",
+      "en": "Tomorrow is the auspicious Gusainji Utsav and Jalebi Utsav. Prepare for the celebration with devotion."
+    },
+    "date": "2026-12-31",
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "id": 3018,
+    "isEnabled": true,
+    "title": {
+      "hi": "आज गुसाईंजी का उत्सव एवं जलेबी उत्सव है 🙏",
+      "gu": "આજે ગુસાઇજીનો ઉત્સવ અને જલેબીનો ઉત્સવ છે 🙏",
+      "en": "Today is Gusainji Utsav and Jalebi Utsav 🙏"
+    },
+    "body": {
+      "hi": "आज श्री गुसाईंजी का पावन उत्सव एवं जलेबी उत्सव है। प्रभु स्मरण एवं भक्तिभाव से उत्सव मनाएं।",
+      "gu": "આજે શ્રી ગુસાઇજીનો પાવન ઉત્સવ અને જલેબીનો ઉત્સવ છે. પ્રભુ સ્મરણ અને ભક્તિભાવથી ઉત્સવ ઉજવો.",
+      "en": "Today is the auspicious Gusainji Utsav and Jalebi Utsav. Spend a peaceful moment in remembrance and devotion."
+    },
+    "date": "2027-01-01",
+    "hour": 8,
+    "minute": 0
   }
+
 ]
