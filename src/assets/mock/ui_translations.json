@@ -638,5 +638,100 @@
     "hi": "पूरी पुस्तक",
     "gu": "સંપૂર્ણ પુસ્તક",
     "en": "Full Book"
+  },
+  "today_tithi_label": {
+    "hi": "आज की तिथि",
+    "gu": "આજની તિથિ",
+    "en": "Today's Tithi"
+  },
+  "today_event_label": {
+    "hi": "आज का कार्यक्रम",
+    "gu": "આજનો કાર્યક્રમ",
+    "en": "Today"
+  },
+  "save_book_offline": {
+    "hi": "ऑफ़लाइन सहेजें",
+    "gu": "ઓફલાઇન સાચવો",
+    "en": "Save Offline"
+  },
+  "book_saved_offline": {
+    "hi": "ऑफ़लाइन सहेजा गया",
+    "gu": "ઓફલાઇન સાચવેલ",
+    "en": "Saved Offline"
+  },
+  "saving_offline_progress": {
+    "hi": "सहेजा जा रहा है",
+    "gu": "સાચવી રહ્યા છીએ",
+    "en": "Saving"
+  },
+  "offline_save_complete": {
+    "hi": "पुस्तक ऑफ़लाइन पढ़ने के लिए सहेजी गई।",
+    "gu": "પુસ્તક ઓફલાઇન વાંચન માટે સાચવવામાં આવ્યું.",
+    "en": "Book saved for offline reading."
+  },
+  "offline_save_removed": {
+    "hi": "ऑफ़लाइन पिन हटाया गया।",
+    "gu": "ઓફલાઇન પિન દૂર કરવામાં આવ્યો.",
+    "en": "Offline save removed."
+  },
+  "offline_requires_internet": {
+    "hi": "ऑफ़लाइन सहेजने के लिए इंटरनेट कनेक्शन आवश्यक है।",
+    "gu": "ઓફલાઇન સાચવવા માટે ઇન્ટરનેટ કનેક્શન જરૂરી છે.",
+    "en": "Internet connection required to save offline."
+  },
+  "bookmark_saved": {
+    "hi": "स्थान बुकमार्क सहेजा गया",
+    "gu": "સ્થાન બુકમાર્ક સાચવ્યું",
+    "en": "Spot bookmark saved"
+  },
+  "bookmark_removed": {
+    "hi": "बुकमार्क हटाया गया",
+    "gu": "બુકમાર્ક દૂર કર્યું",
+    "en": "Bookmark removed"
+  },
+  "jump_to_bookmark": {
+    "hi": "बुकमार्क पर जाएं",
+    "gu": "બુકમાર્ક પર જાઓ",
+    "en": "Jump to Bookmark"
+  },
+  "reader_theme_light": {
+    "hi": "लाइट मोड",
+    "gu": "લાઇટ મોડ",
+    "en": "Light"
+  },
+  "reader_theme_sepia": {
+    "hi": "सेपिया मोड",
+    "gu": "સેપિયા મોડ",
+    "en": "Sepia"
+  },
+  "reader_theme_dark": {
+    "hi": "नाइट मोड",
+    "gu": "નાઇટ મોડ",
+    "en": "Night"
+  },
+  "undo_button": {
+    "hi": "पूर्ववत करें",
+    "gu": "પાછું લાવો",
+    "en": "Undo"
+  },
+  "minimize_player": {
+    "hi": "प्लेयर छोटा करें",
+    "gu": "પ્લેયર નાનું કરો",
+    "en": "Minimize Player"
+  },
+  "expand_player": {
+    "hi": "प्लेयर बड़ा करें",
+    "gu": "પ્લેયર મોટું કરો",
+    "en": "Expand Player"
+  },
+  "login_apple_button": {
+    "hi": "Apple से साइन इन करें",
+    "gu": "Apple થી સાઇન ઇન કરો",
+    "en": "Sign in with Apple"
+  },
+  "login_apple_verified_hint": {
+    "hi": "Apple द्वारा सत्यापित। आगे बढ़ने के लिए कृपया अपना विवरण पूरा करें।",
+    "gu": "Apple દ્વારા ચકાસાયેલ. આગળ વધવા માટે કૃપા કરીને તમારી વિગતો પૂર્ણ કરો.",
+    "en": "Verified with Apple. Please complete your details to continue."
   }
 }
