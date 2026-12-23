@@ -93,5 +93,43 @@
     "chapterCount": 41,
     "chaptersUrl": "mock/books/book_shiksha_patra.json",
     "chapters": []
+  },
+  {
+    "id": "book_bhagavad_gita",
+    "order": 6,
+    "isVisible": true,
+    "coverImageUrl": "images/bhagavad_gita.jpg",
+    "title": {
+      "hi": "श्रीमद्भगवद्गीता",
+      "gu": "શ્રીમદ્ભગવદ્ગીતા",
+      "en": "Shrimad Bhagavad Gita"
+    },
+    "subtitle": {
+      "hi": "सम्पूर्ण १८ अध्याय एवं ७०० श्लोक (अर्थ एवं भावार्थ सहित)",
+      "gu": "સંપૂર્ણ ૧૮ અધ્યાય અને ૭૦૦ શ્લોક (અર્થ અને ભાવાર્થ સહિત)",
+      "en": "Complete 18 Chapters & 700 Verses with Meaning & Explanation"
+    },
+    "chapterCount": 18,
+    "chaptersUrl": "mock/books/book_bhagavad_gita.json",
+    "chapters": []
+  },
+  {
+    "id": "book_shrimad_bhagavatam",
+    "order": 7,
+    "isVisible": true,
+    "coverImageUrl": "images/shrimad_bhagavatam.jpg",
+    "title": {
+      "hi": "श्रीमद्भागवत महापुराण",
+      "gu": "શ્રીમદ્ભાગવત મહાપુરાણ",
+      "en": "Shrimad Bhagavatam"
+    },
+    "subtitle": {
+      "hi": "सम्पूर्ण १२ स्कन्ध (३३५ अध्याय, १४,०९२ श्लोक — अर्थ सहित)",
+      "gu": "સંપૂર્ણ ૧૨ સ્કંધ (૩૩૫ અધ્યાય, ૧૪,૦૯૨ શ્લોક — અર્થ સહિત)",
+      "en": "Complete 12 Skandhas (335 Chapters, 14,092 Verses with Meaning)"
+    },
+    "chapterCount": 335,
+    "chaptersUrl": "mock/books/book_shrimad_bhagavatam.json",
+    "chapters": []
   }
 ]
