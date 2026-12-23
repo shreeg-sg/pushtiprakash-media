@@ -1,0 +1,15 @@
+Shrimad Bhagavatam (Bhagavata Purana) Sanskrit Text Attribution & License
+========================================================================
+Source: GRETIL (Göttingen Register of Electronic Texts in Indian Languages)
+File: sa_bhAgavatapurANa.txt (Complete Bhagavatapurana, Skandhas 1-12: 335 Chapters, 14,092 Verses)
+URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhAgavatapurANa.txt
+Data Entry: Ulrich Stiehl (2020-07-31)
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Notes:
+- Sanskrit Devanagari and Gujarati-script shlokas were transliterated from GRETIL IAST.
+- Hindi, Gujarati, and English verse meanings were freshly generated for PushtiPrakash
+  without copying any copyrighted commentary (such as Gita Press or BBT/Vedabase).
+- Because the GRETIL Sanskrit source is licensed under CC BY-NC-SA 4.0, redistribution
+  must retain attribution, non-commercial terms, and ShareAlike compliance.
