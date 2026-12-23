@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ch_bg_1",
+    "order": 1,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १ - अर्जुन विषाद योग",
+      "gu": "અધ્યાય ૧ - અર્જુન વિષાદ યોગ",
+      "en": "Chapter 1 - The Yoga of Arjuna's Grief"
+    },
+    "subtitle": {
+      "hi": "४७ श्लोक • अर्जुनविषादयोगः",
+      "gu": "૪૭ શ્લોક • અર્જુનવિષાદયોગઃ",
+      "en": "47 Verses • Arjuna-viṣāda-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_1.json"
+  },
+  {
+    "id": "ch_bg_2",
+    "order": 2,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय २ - सांख्य योग",
+      "gu": "અધ્યાય ૨ - સાંખ્ય યોગ",
+      "en": "Chapter 2 - Sankhya Yoga — The Yoga of Knowledge"
+    },
+    "subtitle": {
+      "hi": "७२ श्लोक • सांख्ययोगः",
+      "gu": "૭૨ શ્લોક • સાંખ્યયોગઃ",
+      "en": "72 Verses • Sāṃkhya-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_2.json"
+  },
+  {
+    "id": "ch_bg_3",
+    "order": 3,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ३ - कर्म योग",
+      "gu": "અધ્યાય ૩ - કર્મ યોગ",
+      "en": "Chapter 3 - Karma Yoga — The Yoga of Action"
+    },
+    "subtitle": {
+      "hi": "४३ श्लोक • कर्मयोगः",
+      "gu": "૪૩ શ્લોક • કર્મયોગઃ",
+      "en": "43 Verses • Karma-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_3.json"
+  },
+  {
+    "id": "ch_bg_4",
+    "order": 4,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ४ - ज्ञान-कर्म-संन्यास योग",
+      "gu": "અધ્યાય ૪ - જ્ઞાન-કર્મ-સંન્યાસ યોગ",
+      "en": "Chapter 4 - The Yoga of Knowledge, Action, and Renunciation"
+    },
+    "subtitle": {
+      "hi": "४२ श्लोक • ज्ञानकर्मसंन्यासयोगः",
+      "gu": "૪૨ શ્લોક • જ્ઞાનકર્મસંન્યાસયોગઃ",
+      "en": "42 Verses • Jñāna-karma-sannyāsa-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_4.json"
+  },
+  {
+    "id": "ch_bg_5",
+    "order": 5,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ५ - कर्म संन्यास योग",
+      "gu": "અધ્યાય ૫ - કર્મ સંન્યાસ યોગ",
+      "en": "Chapter 5 - The Yoga of Renunciation of Action"
+    },
+    "subtitle": {
+      "hi": "२९ श्लोक • कर्मसंन्यासयोगः",
+      "gu": "૨૯ શ્લોક • કર્મસંન્યાસયોગઃ",
+      "en": "29 Verses • Karma-saṃnyāsa-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_5.json"
+  },
+  {
+    "id": "ch_bg_6",
+    "order": 6,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ६ - आत्मसंयम योग",
+      "gu": "અધ્યાય ૬ - આત્મસંયમ યોગ",
+      "en": "Chapter 6 - The Yoga of Self-Restraint and Meditation"
+    },
+    "subtitle": {
+      "hi": "४७ श्लोक • आत्मसंयमयोगः",
+      "gu": "૪૭ શ્લોક • આત્મસંયમયોગઃ",
+      "en": "47 Verses • Ātma-saṃyama-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_6.json"
+  },
+  {
+    "id": "ch_bg_7",
+    "order": 7,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ७ - ज्ञान-विज्ञान योग",
+      "gu": "અધ્યાય ૭ - જ્ઞાન-વિજ્ઞાન યોગ",
+      "en": "Chapter 7 - Jnana-Vijnana Yoga — The Yoga of Knowledge and Wisdom"
+    },
+    "subtitle": {
+      "hi": "३० श्लोक • ज्ञानविज्ञानयोगः",
+      "gu": "૩૦ શ્લોક • જ્ઞાનવિજ્ઞાનયોગઃ",
+      "en": "30 Verses • Jñāna-vijñāna-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_7.json"
+  },
+  {
+    "id": "ch_bg_8",
+    "order": 8,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ८ - अक्षर-ब्रह्म योग",
+      "gu": "અધ્યાય ૮ - અક્ષર-બ્રહ્મ યોગ",
+      "en": "Chapter 8 - Akshara-Brahma Yoga — The Yoga of the Imperishable Brahman"
+    },
+    "subtitle": {
+      "hi": "२८ श्लोक • अक्षरब्रह्मयोगः",
+      "gu": "૨૮ શ્લોક • અક્ષરબ્રહ્મયોગઃ",
+      "en": "28 Verses • Akṣara-brahma-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_8.json"
+  },
+  {
+    "id": "ch_bg_9",
+    "order": 9,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ९ - राज विद्या राज गुह्य योग",
+      "gu": "અધ્યાય ૯ - રાજ વિદ્યા રાજ ગુહ્ય યોગ",
+      "en": "Chapter 9 - The Yoga of Royal Knowledge and Royal Secret"
+    },
+    "subtitle": {
+      "hi": "३४ श्लोक • राजविद्याराजगुह्ययोगः",
+      "gu": "૩૪ શ્લોક • રાજવિદ્યારાજગુહ્યયોગઃ",
+      "en": "34 Verses • Rāja-vidyā-rāja-guhya-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_9.json"
+  },
+  {
+    "id": "ch_bg_10",
+    "order": 10,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १० - विभूति योग",
+      "gu": "અધ્યાય ૧૦ - વિભૂતિ યોગ",
+      "en": "Chapter 10 - The Yoga of Divine Glories"
+    },
+    "subtitle": {
+      "hi": "४२ श्लोक • विभूतियोगः",
+      "gu": "૪૨ શ્લોક • વિભૂતિયોગઃ",
+      "en": "42 Verses • Vibhūti-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_10.json"
+  },
+  {
+    "id": "ch_bg_11",
+    "order": 11,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय ११ - विश्वरूप दर्शन योग",
+      "gu": "અધ્યાય ૧૧ - વિશ્વરૂપ દર્શન યોગ",
+      "en": "Chapter 11 - The Yoga of the Vision of the Cosmic Form"
+    },
+    "subtitle": {
+      "hi": "५५ श्लोक • विश्वरूपदर्शनयोगः",
+      "gu": "૫૫ શ્લોક • વિશ્વરૂપદર્શનયોગઃ",
+      "en": "55 Verses • Viśvarūpa-darśana-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_11.json"
+  },
+  {
+    "id": "ch_bg_12",
+    "order": 12,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १२ - भक्ति योग",
+      "gu": "અધ્યાય ૧૨ - ભક્તિ યોગ",
+      "en": "Chapter 12 - Bhakti Yoga — The Yoga of Devotion"
+    },
+    "subtitle": {
+      "hi": "२० श्लोक • भक्तियोगः",
+      "gu": "૨૦ શ્લોક • ભક્તિયોગઃ",
+      "en": "20 Verses • Bhakti-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_12.json"
+  },
+  {
+    "id": "ch_bg_13",
+    "order": 13,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १३ - क्षेत्र-क्षेत्रज्ञ विभाग योग",
+      "gu": "અધ્યાય ૧૩ - ક્ષેત્ર-ક્ષેત્રજ્ઞ વિભાગ યોગ",
+      "en": "Chapter 13 - The Yoga of the Distinction between the Field and the Knower of the Field"
+    },
+    "subtitle": {
+      "hi": "३४ श्लोक • क्षेत्रक्षेत्रज्ञविभागयोगः",
+      "gu": "૩૪ શ્લોક • ક્ષેત્રક્ષેત્રજ્ઞવિભાગયોગઃ",
+      "en": "34 Verses • Kṣetra-kṣetrajña-vibhāga-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_13.json"
+  },
+  {
+    "id": "ch_bg_14",
+    "order": 14,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १४ - गुणत्रय विभाग योग",
+      "gu": "અધ્યાય ૧૪ - ગુણત્રય વિભાગ યોગ",
+      "en": "Chapter 14 - The Yoga of the Distinction of the Three Guṇas"
+    },
+    "subtitle": {
+      "hi": "२७ श्लोक • गुणत्रयविभागयोगः",
+      "gu": "૨૭ શ્લોક • ગુણત્રયવિભાગયોગઃ",
+      "en": "27 Verses • Guṇatraya-vibhāga-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_14.json"
+  },
+  {
+    "id": "ch_bg_15",
+    "order": 15,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १५ - पुरुषोत्तम योग",
+      "gu": "અધ્યાય ૧૫ - પુરુષોત્તમ યોગ",
+      "en": "Chapter 15 - The Yoga of the Supreme Person"
+    },
+    "subtitle": {
+      "hi": "२० श्लोक • पुरुषोत्तमयोगः",
+      "gu": "૨૦ શ્લોક • પુરુષોત્તમયોગઃ",
+      "en": "20 Verses • Puruṣottama-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_15.json"
+  },
+  {
+    "id": "ch_bg_16",
+    "order": 16,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १६ - दैवासुर सम्पद् विभाग योग",
+      "gu": "અધ્યાય ૧૬ - દૈવાસુર સમ્પદ્ વિભાગ યોગ",
+      "en": "Chapter 16 - The Yoga of the Division between Divine and Demoniac Endowments"
+    },
+    "subtitle": {
+      "hi": "२४ श्लोक • दैवासुरसम्पद्विभागयोगः",
+      "gu": "૨૪ શ્લોક • દૈવાસુરસમ્પદ્વિભાગયોગઃ",
+      "en": "24 Verses • Daivāsura-sampadvibhāga-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_16.json"
+  },
+  {
+    "id": "ch_bg_17",
+    "order": 17,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १७ - श्रद्धात्रय विभाग योग",
+      "gu": "અધ્યાય ૧૭ - શ્રદ્ધાત્રય વિભાગ યોગ",
+      "en": "Chapter 17 - The Yoga of the Threefold Division of Faith"
+    },
+    "subtitle": {
+      "hi": "२८ श्लोक • श्रद्धात्रयविभागयोगः",
+      "gu": "૨૮ શ્લોક • શ્રદ્ધાત્રયવિભાગયોગઃ",
+      "en": "28 Verses • Śraddhātraya-vibhāga-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_17.json"
+  },
+  {
+    "id": "ch_bg_18",
+    "order": 18,
+    "isVisible": true,
+    "title": {
+      "hi": "अध्याय १८ - मोक्ष संन्यास योग",
+      "gu": "અધ્યાય ૧૮ - મોક્ષ સંન્યાસ યોગ",
+      "en": "Chapter 18 - The Yoga of Liberation through Renunciation"
+    },
+    "subtitle": {
+      "hi": "७८ श्लोक • मोक्षसंन्यासयोगः",
+      "gu": "૭૮ શ્લોક • મોક્ષસંન્યાસયોગઃ",
+      "en": "78 Verses • Mokṣa-sannyāsa-yogaḥ"
+    },
+    "audioUrl": {
+      "hi": "",
+      "gu": "",
+      "en": ""
+    },
+    "contentUrl": "chapters/book_bhagavad_gita/ch_bg_18.json"
+  }
+]
