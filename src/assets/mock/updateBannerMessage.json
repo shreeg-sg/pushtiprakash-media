@@ -12,14 +12,14 @@
     }
   },
   {
-    "id": "banner_varta84_launch",
+    "id": "banner_book_launch",
     "order": 1,
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-15",
+    "startDate": "2026-12-24",
+    "endDate": "2027-01-03",
     "isNew": true,
-    "isEnabled": false,
-    "targetBookId": "book_84_varta",
-    "targetChapterId": "ch_varta84_1",
+    "isEnabled": true,
+    "targetBookId": "book_shrimad_bhagavatam",
+    "targetChapterId": "",
     "actionLabel": {
       "hi": "अभी पढ़ें",
       "gu": "હવે વાંચો",
@@ -27,10 +27,31 @@
       "en": "Read Now"
     },
     "message": {
-      "hi": "<b>नया ग्रंथ जोड़ा गया:</b> श्री ८४ वैष्णव की वार्ता अब हिंदी, गुजराती और अंग्रेजी में उपलब्ध है।",
-      "gu": "<b>નવો ગ્રંથ ઉમેરાયો:</b> શ્રી ૮૪ વૈષ્ણવની વાર્તા હવે ગુજરાતી, હિન્દી અને અંગ્રેજીમાં ઉપલબ્ધ છે.",
+      "hi": "<b>नया ग्रंथ जोड़ा गया:</b> श्रीमद्भागवत महापुराण अब हिंदी, गुजराती और अंग्रेजी में उपलब्ध है।",
+      "gu": "<b>નવો ગ્રંથ ઉમેરાયો:</b> શ્રીમદ્ભાગવત મહાપુરાણ હવે ગુજરાતી, હિન્દી અને અંગ્રેજીમાં ઉપલબ્ધ છે.",
       "mr": "<b>नवीन ग्रंथ जोडला गेला:</b> श्री ८४ वैष्णवांची वार्ता आता उपलब्ध आहे.",
-      "en": "<b>New Scripture Added:</b> Shri 84 Vaishnav ki Varta is now available in Gujarati, Hindi, and English."
+      "en": "<b>New Scripture Added:</b> Shrimad Bhagavatam is now available in Gujarati, Hindi, and English."
+    }
+  },
+{
+    "id": "banner_book_launch2",
+    "order": 6,
+    "startDate": "2026-12-24",
+    "endDate": "2027-01-03",
+    "isNew": true,
+    "isEnabled": true,
+    "targetBookId": "book_bhagavad_gita",
+    "targetChapterId": "",
+    "actionLabel": {
+      "hi": "अभी पढ़ें",
+      "gu": "હવે વાંચો",
+      "mr": "आता वाचा",
+      "en": "Read Now"
+    },
+    "message": {
+      "hi": "<b>नया ग्रंथ जोड़ा गया:</b> श्रीमद्भगवद्गीता (अर्थ सहित) अब हिंदी, गुजराती और अंग्रेजी में उपलब्ध है।",
+      "gu": "<b>નવો ગ્રંથ ઉમેરાયો:</b> શ્રીમદ્ભગવદ્ગીતા (અર્થ સહિત) હવે ગુજરાતી, હિન્દી અને અંગ્રેજીમાં ઉપલબ્ધ છે.",
+      "en": "<b>New Scripture Added:</b> Shrimad Bhagavad Gita (with meaning) is now available in Gujarati, Hindi, and English."
     }
   },
   {
