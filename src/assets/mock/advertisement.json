@@ -1,7 +1,7 @@
 [
   {
     "id": "ad_1",
-    "uniqueName": "banner_1",
+    "uniqueName": "jadav",
     "order": 1,
     "isEnabled": true,
     "fromDate": "2026-11-01",
@@ -11,7 +11,7 @@
   },
   {
     "id": "ad_2",
-    "uniqueName": "banner_2",
+    "uniqueName": "tech_bite",
     "order": 2,
     "isEnabled": true,
     "fromDate": "2026-11-01",
@@ -21,7 +21,7 @@
   },
 {
     "id": "ad_3",
-    "uniqueName": "banner_3",
+    "uniqueName": "shakti_jyotish",
     "order": 3,
     "isEnabled": true,
     "fromDate": "2026-11-01",
@@ -31,11 +31,11 @@
   },
   {
     "id": "ad_4",
-    "uniqueName": "banner_4",
+    "uniqueName": "charandas",
     "order": 4,
     "isEnabled": true,
     "fromDate": "2026-11-01",
-    "toDate": "2027-12-31",
+    "toDate": "2026-12-31",
     "url": "https://maps.app.goo.gl/E6V4jdWHSCC2CXALA",
     "imagePath": "images/advertisement/banner_4.jpg"
   }
