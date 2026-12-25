@@ -3,7 +3,7 @@
     "id": "banner_default",
     "order": 99,
     "isDefault": true,
-    "isEnabled": true,
+    "isEnabled": false,
     "message": {
       "hi": "पुष्टिप्रकाश ऐप में आपका हार्दिक स्वागत है। नित्य पठन एवं श्रवण करें।",
       "gu": "પુષ્ટિપ્રકાશ એપમાં આપનું હાર્દિક સ્વાગત છે. નિત્ય પઠન અને શ્રવણ કરો.",
@@ -13,7 +13,7 @@
   },
   {
     "id": "banner_book_launch",
-    "order": 1,
+    "order": 7,
     "startDate": "2026-12-24",
     "endDate": "2027-01-03",
     "isNew": true,
