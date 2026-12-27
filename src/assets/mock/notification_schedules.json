@@ -56,6 +56,38 @@
     "targetBookId": "book_nitya_stotra",
     "targetChapterId": "ch_ns_sarvottam_stotra"
   },
+{
+  "id": 104,
+  "isEnabled": true,
+  "title": {
+    "hi": "धनुर्मास समाप्ति",
+    "gu": "ધનુર્માસ સમાપ્તિ",
+    "en": "Dhanurmas Samapti"
+  },
+  "body": {
+    "hi": "आज धनुर्मास समाप्ति है। प्रभु स्मरण के साथ शुभ दिन की शुरुआत करें।",
+    "gu": "આજે ધનુર્માસ સમાપ્તિ છે. પ્રભુ સ્મરણ સાથે શુભ દિવસની શરૂઆત કરો.",
+    "en": "Today is Dhanurmas Samapti. Start your day with remembrance and blessings."
+  },
+  "date": "2027-01-14",
+  "time": "07:30"
+},
+{
+  "id": 105,
+  "isEnabled": true,
+  "title": {
+    "hi": "शुभ मकर संक्रांति",
+    "gu": "શુભ મકર સંક્રાંતિ",
+    "en": "Happy Makar Sankranti"
+  },
+  "body": {
+    "hi": "मकर संक्रांति की हार्दिक शुभकामनाएँ! प्रभु की कृपा से आपका दिन और वर्ष मंगलमय हो।",
+    "gu": "મકર સંક્રાંતિની હાર્દિક શુભેચ્છાઓ! પ્રભુની કૃપાથી તમારો દિવસ અને વર્ષ મંગળમય રહે.",
+    "en": "Warm wishes on Makar Sankranti! May your day and year ahead be filled with peace and blessings."
+  },
+  "date": "2027-01-15",
+  "time": "07:30"
+},
   {
     "id": 201,
     "isEnabled": true,
