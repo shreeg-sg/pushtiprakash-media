@@ -31,11 +31,11 @@
     "gu": "શું તમે આજના દિવસ માટે પ્રભુનો આભાર માન્યો?",
     "en": "Have you thanked God for today?"
   },
-"hour": 21,
+    "hour": 21,
     "minute": 30,
     "repeatsDaily": true,
     "targetBookId": "book_nitya_stotra",
-    "targetChapterId": "ch_ns_mangalacharanam"
+    "targetChapterId": "ch_ns_ratre_suti_vakhate_pad"
 },
   {
     "id": 103,
