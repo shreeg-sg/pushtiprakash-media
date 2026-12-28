@@ -31,6 +31,14 @@
             "gu": "શ્રી મત્પ્રભુચરણ શ્રી વિટ્ઠલનાથજી કો ઉત્સવ (1572). જનવરી સન્ 2027 કો પ્રારમ્ભ.",
             "en": "Shri matprabhucharan Shri vitthalanathajee ko utsav (1572). Janavaree san 2027 ko prarambha."
           }
+        },
+        {
+          "id": "evt_2027_01_01_mahurat",
+          "title": {
+            "hi": "तिथि फल: सौभाग्य पावे, दिन बहुत लगे, कुशल सूं घर आवे।",
+            "gu": "તિથિ ફળ: સૌભાગ્ય પ્રાપ્ત થાય, દિવસો વધુ લાગે, કુશળતાથી ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Good fortune; may take many days, but safe return home."
+          }
         }
       ]
     },
@@ -49,7 +57,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_02_mahurat",
+          "title": {
+            "hi": "तिथि फल: क्लेश होय, जीवनाश नहीं, सौभाग्य पावे नहीं।",
+            "gu": "તિથિ ફળ: ક્લેશ થાય, જીવનાશ (મોટી હાનિ) નહીં, પરંતુ સૌભાગ્ય પ્રાપ્ત ન થાય.",
+            "en": "Tithi Phal: Distress, no severe harm, but no good fortune."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-03",
@@ -74,6 +91,14 @@
             "gu": "સફલા એકાદશી વ્રતમ્. ફલ અવશ્ય ભોગ ધરનો, ફલન કે દાન અવશ્ય કરનો. તિલકાયિત શ્રી ગોવિન્દજી મહારાજ કો ઉત્સવ (1769).",
             "en": "Saphala Ekadashi Vrat. Phal avashy bhog dharano, phalan ke dan avashy karano. Tilakayit Shri govindajee maharaj ko utsav (1769)."
           }
+        },
+        {
+          "id": "evt_2027_01_03_mahurat",
+          "title": {
+            "hi": "तिथि फल: मार्ग में सिद्धि, मित्र मिले, विघ्न मिटे, धन को लाभ होय।",
+            "gu": "તિથિ ફળ: માર્ગમાં સિદ્ધિ, મિત્ર મળે, વિઘ્ન મટે, ધનનો લાભ થાય.",
+            "en": "Tithi Phal: Success on the journey, meeting of friends, obstacles removed, and financial gain."
+          }
         }
       ]
     },
@@ -92,7 +117,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_04_mahurat",
+          "title": {
+            "hi": "तिथि फल: बहोत सुख होय, क्लेश न होय, अर्थ पूर्ण होय।",
+            "gu": "તિથિ ફળ: ખૂબ સુખ થાય, ક્લેશ ન થાય, અર્થ (કાર્ય) પૂર્ણ થાય.",
+            "en": "Tithi Phal: Great happiness, no distress, and fulfillment of purpose."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-05",
@@ -109,7 +143,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_05_mahurat",
+          "title": {
+            "hi": "तिथि फल: क्लेश होय, जीव नाश होय, कुशल सूं घर नहीं आवे।",
+            "gu": "તિથિ ફળ: ક્લેશ થાય, જીવનાશ (હાનિ) થાય, કુશળતાથી ઘરે પાછા ન અવાય.",
+            "en": "Tithi Phal: Distress, risk of harm, and difficulty returning home safely."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-06",
@@ -177,6 +220,14 @@
             "gu": "ઇષ્ટિઃ.",
             "en": "Ishtih."
           }
+        },
+        {
+          "id": "evt_2027_01_08_mahurat",
+          "title": {
+            "hi": "तिथि फल: बहोत सुख होय, क्लेश न होय, अर्थ पूर्ण होय।",
+            "gu": "તિથિ ફળ: ખૂબ સુખ થાય, ક્લેશ ન થાય, અર્થ (કાર્ય) પૂર્ણ થાય.",
+            "en": "Tithi Phal: Great happiness, no distress, and fulfillment of purpose."
+          }
         }
       ]
     },
@@ -195,7 +246,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_09_mahurat",
+          "title": {
+            "hi": "तिथि फल: महाभारत होय, अशुभ, जीवनाश होय।",
+            "gu": "તિથિ ફળ: મહાકલહ (વિવાદ) થાય, અશુભ, જીવનાશ (મોટી હાનિ) થાય.",
+            "en": "Tithi Phal: Major conflict, inauspicious, and risk of severe harm."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-10",
@@ -212,7 +272,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_10_mahurat",
+          "title": {
+            "hi": "तिथि फल: अर्थपूर्ण होय, कामनापूर्ण होय।",
+            "gu": "તિથિ ફળ: અર્થપૂર્ણ (લાભદાયી) થાય, કામના પૂર્ણ થાય.",
+            "en": "Tithi Phal: Fruitful outcome and fulfillment of desires."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-11",
@@ -229,7 +298,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_11_mahurat",
+          "title": {
+            "hi": "तिथि फल: अर्थपूर्ण होय, कामनापूर्ण होय।",
+            "gu": "તિથિ ફળ: અર્થપૂર્ણ (લાભદાયી) થાય, કામના પૂર્ણ થાય.",
+            "en": "Tithi Phal: Fruitful outcome and fulfillment of desires."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-12",
@@ -246,7 +324,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_12_mahurat",
+          "title": {
+            "hi": "तिथि फल: क्लेश होय, जीव नाश होय, कुशल सूं घर नहीं आवे।",
+            "gu": "તિથિ ફળ: ક્લેશ થાય, જીવનાશ (હાનિ) થાય, કુશળતાથી ઘરે પાછા ન અવાય.",
+            "en": "Tithi Phal: Distress, risk of harm, and difficulty returning home safely."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-13",
@@ -263,7 +350,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_13_mahurat",
+          "title": {
+            "hi": "तिथि फल: वस्तु लाभ होय, मित्र मिले, व्याधि मिटे।",
+            "gu": "તિથિ ફળ: વસ્તુ લાભ થાય, મિત્ર મળે, વ્યાધિ (રોગ/પીડા) મટે.",
+            "en": "Tithi Phal: Material gain, meeting of friends, and relief from ailments."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-14",
@@ -287,6 +383,14 @@
             "hi": "नित्य लीलास्थ गो. श्री 108 श्री दामोदरलाल जी महाराज को उत्सव (1953)। भोगी, धनुर्मास की समाप्ति।",
             "gu": "નિત્ય લીલાસ્થ ગો. શ્રી 108 શ્રી દામોદરલાલ જી મહારાજ કો ઉત્સવ (1953). ભોગી, ધનુર્માસ કી સમાપ્તિ.",
             "en": "Nity leelasth go. Shri 108 Shri damodaralal jee maharaj ko utsav (1953). Bhogee, dhanurmas kee samapti."
+          }
+        },
+        {
+          "id": "evt_2027_01_14_mahurat",
+          "title": {
+            "hi": "तिथि फल: महाचिन्ता होय, वियोग कदाचित घर आवे।",
+            "gu": "તિથિ ફળ: મહાચિંતા થાય, વિયોગ થાય, કદાચ જ ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Great worry and separation; uncertain return home."
           }
         }
       ]
@@ -314,6 +418,14 @@
             "gu": "મકર સંક્રાન્તિઃ. તિલવા ગોપીવલ્લભ મેં અથવા રાજભોગ મેં તા પીછે દાન શ્રાદ્ધાદિ કરને. અબકે યહ સંક્રાન્તિ 6 ગુરુ કૂં રાત્રિ કે 9 બજકે 11 મિનિટ પર બૈઠે હૈ. તાસૂં પુણ્યકાલ આજ સૂર્યોદય સે લેકે દિનકે 3 બજકે 23 મિનિટ પર્યન્ત હૈ. તામે ભી સૂર્યોદય કે પાસ કે 2 ઘંટા અતિ મુખ્ય પુણ્યકાલ હૈ. ઉત્તરાયણ.",
             "en": "Makar sankrantih. Tilava gopeevallabh men athava rajabhog men ta peechhe dan shraddhadi karane. Abake yah sankranti 6 guru koon ratri ke 9 bajake 11 minit par baithe hai. Tasoon punyakal aaj sooryoday se leke dinake 3 bajake 23 minit paryant hai. Tame bhee sooryoday ke pas ke 2 ghanta ati mukhy punyakal hai. Uttarayana."
           }
+        },
+        {
+          "id": "evt_2027_01_15_mahurat",
+          "title": {
+            "hi": "तिथि फल: सौभाग्य पावे, रत्न सहित भलीभांति सूं घर आवे।",
+            "gu": "તિથિ ફળ: સૌભાગ્ય પ્રાપ્ત થાય, રત્ન (ધન) સહિત ભલીભાંતિ ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Good fortune and a safe, prosperous return home with wealth."
+          }
         }
       ]
     },
@@ -332,7 +444,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_16_mahurat",
+          "title": {
+            "hi": "तिथि फल: मिलवो न होय, बहुत बुरो होय, जीवनाश होय।",
+            "gu": "તિથિ ફળ: મેળાપ ન થાય, ખૂબ ખરાબ થાય, જીવનાશ (મોટી હાનિ) થાય.",
+            "en": "Tithi Phal: No reunion, very unfavorable, and risk of severe harm."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-17",
@@ -349,7 +470,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_17_mahurat",
+          "title": {
+            "hi": "तिथि फल: आशा पूर्ण होय, सौभाग्य पावे, कामना सिद्ध होय।",
+            "gu": "તિથિ ફળ: આશા પૂર્ણ થાય, સૌભાગ્ય પ્રાપ્ત થાય, કામના સિદ્ધ થાય.",
+            "en": "Tithi Phal: Hopes fulfilled, good fortune, and wishes accomplished."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-18",
@@ -366,7 +496,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_18_mahurat",
+          "title": {
+            "hi": "तिथि फल: सौभाग्य पावे, दिन बहुत लगे, कुशल सूं घर आवे।",
+            "gu": "તિથિ ફળ: સૌભાગ્ય પ્રાપ્ત થાય, દિવસો વધુ લાગે, કુશળતાથી ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Good fortune; may take many days, but safe return home."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-19",
@@ -391,6 +530,14 @@
             "gu": "પુત્રદા એકાદશી વ્રતમ્.",
             "en": "Putrada Ekadashi Vrat."
           }
+        },
+        {
+          "id": "evt_2027_01_19_mahurat",
+          "title": {
+            "hi": "तिथि फल: क्लेश होय, जीवनाश नहीं, सौभाग्य पावे नहीं।",
+            "gu": "તિથિ ફળ: ક્લેશ થાય, જીવનાશ (મોટી હાનિ) નહીં, પરંતુ સૌભાગ્ય પ્રાપ્ત ન થાય.",
+            "en": "Tithi Phal: Distress, no severe harm, but no good fortune."
+          }
         }
       ]
     },
@@ -409,7 +556,16 @@
       },
       "paksha": "shukla",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_20_mahurat",
+          "title": {
+            "hi": "तिथि फल: अर्थपूर्ण होय, कामनापूर्ण होय।",
+            "gu": "તિથિ ફળ: અર્થપૂર્ણ (લાભદાયી) થાય, કામના પૂર્ણ થાય.",
+            "en": "Tithi Phal: Fruitful outcome and fulfillment of desires."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-21",
@@ -451,6 +607,14 @@
             "gu": "માઘ સ્નાનારમ્ભઃ.",
             "en": "Magh snanarambhah."
           }
+        },
+        {
+          "id": "evt_2027_01_22_mahurat",
+          "title": {
+            "hi": "तिथि फल: वस्तु लाभ होय, मित्र मिले, व्याधि मिटे।",
+            "gu": "તિથિ ફળ: વસ્તુ લાભ થાય, મિત્ર મળે, વ્યાધિ (રોગ/પીડા) મટે.",
+            "en": "Tithi Phal: Material gain, meeting of friends, and relief from ailments."
+          }
         }
       ]
     },
@@ -477,6 +641,14 @@
             "gu": "ઇષ્ટિઃ.",
             "en": "Ishtih."
           }
+        },
+        {
+          "id": "evt_2027_01_23_mahurat",
+          "title": {
+            "hi": "तिथि फल: बहोत सुख होय, क्लेश न होय, अर्थ पूर्ण होय।",
+            "gu": "તિથિ ફળ: ખૂબ સુખ થાય, ક્લેશ ન થાય, અર્થ (કાર્ય) પૂર્ણ થાય.",
+            "en": "Tithi Phal: Great happiness, no distress, and fulfillment of purpose."
+          }
         }
       ]
     },
@@ -495,7 +667,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_24_mahurat",
+          "title": {
+            "hi": "तिथि फल: महाभारत होय, अशुभ, जीवनाश होय।",
+            "gu": "તિથિ ફળ: મહાકલહ (વિવાદ) થાય, અશુભ, જીવનાશ (મોટી હાનિ) થાય.",
+            "en": "Tithi Phal: Major conflict, inauspicious, and risk of severe harm."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-25",
@@ -512,7 +693,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_25_mahurat",
+          "title": {
+            "hi": "तिथि फल: अर्थपूर्ण होय, कामनापूर्ण होय।",
+            "gu": "તિથિ ફળ: અર્થપૂર્ણ (લાભદાયી) થાય, કામના પૂર્ણ થાય.",
+            "en": "Tithi Phal: Fruitful outcome and fulfillment of desires."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-26",
@@ -529,7 +719,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_26_mahurat",
+          "title": {
+            "hi": "तिथि फल: वस्तु लाभ होय, मित्र मिले, व्याधि मिटे।",
+            "gu": "તિથિ ફળ: વસ્તુ લાભ થાય, મિત્ર મળે, વ્યાધિ (રોગ/પીડા) મટે.",
+            "en": "Tithi Phal: Material gain, meeting of friends, and relief from ailments."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-27",
@@ -546,7 +745,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_27_mahurat",
+          "title": {
+            "hi": "तिथि फल: महाचिन्ता होय, वियोग कदाचित घर आवे।",
+            "gu": "તિથિ ફળ: મહાચિંતા થાય, વિયોગ થાય, કદાચ જ ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Great worry and separation; uncertain return home."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-28",
@@ -570,6 +778,14 @@
             "hi": "पीली घटा।",
             "gu": "પીલી ઘટા.",
             "en": "Peelee ghata."
+          }
+        },
+        {
+          "id": "evt_2027_01_28_mahurat",
+          "title": {
+            "hi": "तिथि फल: सौभाग्य पावे, रत्न सहित भलीभांति सूं घर आवे।",
+            "gu": "તિથિ ફળ: સૌભાગ્ય પ્રાપ્ત થાય, રત્ન (ધન) સહિત ભલીભાંતિ ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Good fortune and a safe, prosperous return home with wealth."
           }
         }
       ]
@@ -597,6 +813,14 @@
             "gu": "બડ઼ે દામોદરજી (શ્રી દાઊજી) મહારાજ કો ઉત્સવ (1711).",
             "en": "Bade damodarajee (Shri daoojee) maharaj ko utsav (1711)."
           }
+        },
+        {
+          "id": "evt_2027_01_29_mahurat",
+          "title": {
+            "hi": "तिथि फल: मिलवो न होय, बहुत बुरो होय, जीवनाश होय।",
+            "gu": "તિથિ ફળ: મેળાપ ન થાય, ખૂબ ખરાબ થાય, જીવનાશ (મોટી હાનિ) થાય.",
+            "en": "Tithi Phal: No reunion, very unfavorable, and risk of severe harm."
+          }
         }
       ]
     },
@@ -615,7 +839,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_30_mahurat",
+          "title": {
+            "hi": "तिथि फल: आशा पूर्ण होय, सौभाग्य पावे, कामना सिद्ध होय।",
+            "gu": "તિથિ ફળ: આશા પૂર્ણ થાય, સૌભાગ્ય પ્રાપ્ત થાય, કામના સિદ્ધ થાય.",
+            "en": "Tithi Phal: Hopes fulfilled, good fortune, and wishes accomplished."
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-31",
@@ -632,7 +865,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_01_31_mahurat",
+          "title": {
+            "hi": "तिथि फल: सौभाग्य पावे, दिन बहुत लगे, कुशल सूं घर आवे।",
+            "gu": "તિથિ ફળ: સૌભાગ્ય પ્રાપ્ત થાય, દિવસો વધુ લાગે, કુશળતાથી ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Good fortune; may take many days, but safe return home."
+          }
+        }
+      ]
     }
   ]
 }
