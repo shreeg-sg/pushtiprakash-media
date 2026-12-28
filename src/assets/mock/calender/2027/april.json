@@ -23,7 +23,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_04_01_mahurat",
+          "title": {
+            "hi": "तिथि फल: मिलवो न होय, बहुत बुरो होय, जीवनाश होय।",
+            "gu": "તિથિ ફળ: મેળાપ ન થાય, ખૂબ ખરાબ થાય, જીવનાશ (મોટી હાનિ) થાય.",
+            "en": "Tithi Phal: No reunion, very unfavorable, and risk of severe harm."
+          }
+        }
+      ]
     },
     {
       "id": "2027-04-02",
@@ -48,6 +57,14 @@
             "gu": "પાપમોચિની એકાદશી વ્રતમ્.",
             "en": "Papamochinee Ekadashi Vrat."
           }
+        },
+        {
+          "id": "evt_2027_04_02_mahurat",
+          "title": {
+            "hi": "तिथि फल: आशा पूर्ण होय, सौभाग्य पावे, कामना सिद्ध होय।",
+            "gu": "તિથિ ફળ: આશા પૂર્ણ થાય, સૌભાગ્ય પ્રાપ્ત થાય, કામના સિદ્ધ થાય.",
+            "en": "Tithi Phal: Hopes fulfilled, good fortune, and wishes accomplished."
+          }
         }
       ]
     },
@@ -66,7 +83,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_04_03_mahurat",
+          "title": {
+            "hi": "तिथि फल: सौभाग्य पावे, दिन बहुत लगे, कुशल सूं घर आवे।",
+            "gu": "તિથિ ફળ: સૌભાગ્ય પ્રાપ્ત થાય, દિવસો વધુ લાગે, કુશળતાથી ઘરે પાછા અવાય.",
+            "en": "Tithi Phal: Good fortune; may take many days, but safe return home."
+          }
+        }
+      ]
     },
     {
       "id": "2027-04-04",
@@ -83,7 +109,16 @@
       },
       "paksha": "krishna",
       "isHighlighted": false,
-      "events": []
+      "events": [
+        {
+          "id": "evt_2027_04_04_mahurat",
+          "title": {
+            "hi": "तिथि फल: बहोत सुख होय, क्लेश न होय, अर्थ पूर्ण होय।",
+            "gu": "તિથિ ફળ: ખૂબ સુખ થાય, ક્લેશ ન થાય, અર્થ (કાર્ય) પૂર્ણ થાય.",
+            "en": "Tithi Phal: Great happiness, no distress, and fulfillment of purpose."
+          }
+        }
+      ]
     },
     {
       "id": "2027-04-05",
